@@ -1,0 +1,2914 @@
+{
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "cvData": {
+    "personal": {
+      "name": "Louis Tomczyk",
+      "display": {
+        "first": "ℓouis",
+        "last": "tomczyk"
+      },
+      "links": {
+        "github": "https://github.com/luyi-louis",
+        "orcid": "https://orcid.org/0000-0001-7865-8230",
+        "zenodo": "https://zenodo.org/search?q=%22Louis%20Tomczyk%22"
+      },
+      "cvPdfs": [
+        {
+          "id": "business",
+          "label": {
+            "en": "CV — Industry",
+            "fr": "CV — Industrie"
+          },
+          "files": {
+            "en": "/cv/tomczyk_cv_business_en.pdf",
+            "fr": "/cv/tomczyk_cv_business_fr.pdf"
+          }
+        },
+        {
+          "id": "academic",
+          "label": {
+            "en": "CV — Academic",
+            "fr": "CV — Académique"
+          },
+          "files": {
+            "en": "/cv/tomczyk_cv_academic_en.pdf",
+            "fr": "/cv/tomczyk_cv_academic_fr.pdf"
+          }
+        }
+      ]
+    },
+    "experience": [
+      {
+        "id": "bktel-current",
+        "title": {
+          "en": "Product Line Manager — High-Power & Narrow-Linewidth",
+          "fr": "Product Line Manager — haute puissance & faibles largeurs de raies"
+        },
+        "company": "BKtel Photonics",
+        "location": "Lannion, France",
+        "startDate": "02/2026",
+        "endDate": "Present",
+        "logos": [
+          "/logos/bktel.png"
+        ],
+        "description": {
+          "en": [
+            "Diagnostic bench for pulsed and free-space lasers (power, pulse, spectrum) and its control software: from scratch to deployment in offshore production in under six months.",
+            "Nanosecond pulsed fibre lasers and amplifiers: up to 100 W average and 30 kW peak, compact formats at 3 kW peak.",
+            "Technical ownership of both lines (fibre lasers, narrow-linewidth sources), from study to production; R&D up to peer-reviewed articles.",
+            "Integration: mechanical and electrical assembly of racks in a cleanroom; thermal management, laser and electrical safety, insulation tests.",
+            "Product (PLM): product and component specifications with suppliers, requests for quotation, procurement, trade shows; production and customer-return tracking; shipping and customs; research tax credit.",
+            "Software of the lines (bench control, test processes, components, bills of materials), developed with AI coding agents; documentation, training of new hires."
+          ],
+          "fr": [
+            "Banc de diagnostic des lasers impulsionnels et en espace libre (puissance, impulsion, spectre) et son logiciel de pilotage : de zéro au déploiement en production délocalisée en moins de six mois.",
+            "Lasers et amplificateurs fibrés impulsionnels nanoseconde : jusqu’à 100 W moyens et 30 kW crête, formats compacts à 3 kW crête.",
+            "Responsabilité technique des deux lignes (lasers fibrés, sources à faible largeur de raie), de l’étude à la production ; R&D jusqu’aux articles à comité de lecture.",
+            "Intégration : montage mécanique et électrique de racks en salle blanche ; gestion thermique, sécurité laser et électrique, essais d’isolement.",
+            "Produit (PLM) : spécifications produits et composants avec les fournisseurs, appels d’offres, approvisionnements, salons ; suivi de production et des retours clients ; expédition et douane ; crédit d’impôt recherche.",
+            "Logiciels des lignes (pilotage du banc, process de test, composants, nomenclatures), développés avec des agents de code IA ; documentation et formation des nouveaux arrivants."
+          ]
+        },
+        "tags": [
+          "photonics",
+          "fiber-lasers",
+          "product-management",
+          "R&D"
+        ]
+      },
+      {
+        "id": "phd-research",
+        "title": {
+          "en": "PhD: Enhanced monitoring solutions for optical fiber networks",
+          "fr": "Doctorat : Solutions de surveillance avancée des réseaux optiques"
+        },
+        "company": "Télécom Paris, Institut Polytechnique de Paris",
+        "location": "Palaiseau, France",
+        "startDate": "04/2022",
+        "endDate": "09/2025",
+        "logos": [
+          "/logos/telecom-paris-2019.png"
+        ],
+        "description": {
+          "en": [
+            "Monitoring of physical parameters (power, polarisation, laser phase noise) in coherent optical systems, to prevent outages.",
+            "Longitudinal power profile estimation (LPPE, MATLAB) from the Kerr effect (SPM/XPM) and dispersion; IEEE/OECC 2023.",
+            "Gaussian Linear Interference model of nonlinearity–dispersion interactions (thesis).",
+            "Equalisation with adaptive FIR filters (Python) and a Kullback–Leibler loss; IEEE/ECOC 2024, IEEE/JLT 2025."
+          ],
+          "fr": [
+            "Suivi des paramètres physiques (puissance, polarisation, bruit de phase laser) des systèmes optiques cohérents, pour prévenir les pannes.",
+            "Estimation du profil longitudinal de puissance (LPPE, MATLAB) par effet Kerr (SPM/XPM) et dispersion ; IEEE/OECC 2023.",
+            "Modèle Gaussian Linear Interference des interactions non linéarité–dispersion (thèse).",
+            "Égalisation par filtres FIR adaptatifs (Python), perte de Kullback–Leibler ; IEEE/ECOC 2024, IEEE/JLT 2025."
+          ]
+        },
+        "tags": [
+          "optical-communications",
+          "signal-processing",
+          "research",
+          "Python",
+          "MATLAB"
+        ]
+      },
+      {
+        "id": "prof",
+        "title": {
+          "en": "Teaching Assistant (tutorials and laboratory sessions)",
+          "fr": "Chargé de travaux dirigés et de travaux pratiques"
+        },
+        "company": "Télécom Paris, Institut Polytechnique de Paris",
+        "location": "Palaiseau, France",
+        "startDate": "09/2022",
+        "endDate": "05/2025",
+        "logos": [
+          "/logos/telecom-paris-2019.png"
+        ],
+        "description": {
+          "en": [
+            "Optics and Photonics (COM101): tutorials and labs (diffraction, holography, lasers, fibres); solutions and code on Zenodo (CC BY 4.0).",
+            "Electronics of Acquisition Systems (ELEC101): labs on analogue filtering and A/D conversion.",
+            "Climate Change Science (TSE101): tutorials on the Kaya identity.",
+            "Introduction to Quantum Technologies: semiconductor tutorials (PN junction, components), spring 2025."
+          ],
+          "fr": [
+            "Optique et photonique (COM101) : TD et TP (diffraction, holographie, lasers, fibres) ; corrigés et code sur Zenodo (CC BY 4.0).",
+            "Électronique des systèmes d’acquisition (ELEC101) : TP de filtrage analogique et de conversion analogique/numérique.",
+            "Sciences du changement climatique (TSE101) : TD sur l’équation de Kaya.",
+            "Introduction aux technologies quantiques : TD sur les semi-conducteurs (jonction PN, composants), printemps 2025."
+          ]
+        },
+        "tags": [
+          "teaching",
+          "optics",
+          "education"
+        ]
+      },
+      {
+        "id": "private-tutor",
+        "title": {
+          "en": "Private Tutor",
+          "fr": "Cours particuliers"
+        },
+        "company": "Acadomia / Anacours",
+        "location": "Paris, France",
+        "startDate": "09/2023",
+        "endDate": "Present",
+        "logos": [
+          "/logos/acadomia.png",
+          "/logos/anacours.png"
+        ],
+        "description": {
+          "en": [
+            "First- and second-year undergraduates: electromagnetism, thermodynamics, mechanics, diffusion, real analysis.",
+            "Secondary school: mathematics, physics, computer science."
+          ],
+          "fr": [
+            "Licence (1re et 2e années) : électromagnétisme, thermodynamique, mécanique, diffusion, analyse réelle.",
+            "Lycée : mathématiques, physique, informatique."
+          ]
+        },
+        "tags": [
+          "education",
+          "physics",
+          "mathematics"
+        ]
+      },
+      {
+        "id": "bktel-apprentice",
+        "title": {
+          "en": "Laser Engineer (Apprenticeship)",
+          "fr": "Ingénieur laser (apprentissage)"
+        },
+        "company": "BKtel Photonics",
+        "location": "Lannion, France",
+        "startDate": "09/2020",
+        "endDate": "08/2021",
+        "logos": [
+          "/logos/bktel.png"
+        ],
+        "description": {
+          "en": [
+            "Design, fabrication and characterisation of high-power CW fibre lasers of 10, 20 and 100 W (20 W PM @1060 nm, 100 W @1040 nm).",
+            "Power scaling: Cladding Power Strippers, TMI, multimode optimisation, High Order Modes.",
+            "Multi-stage MOPA and counter-propagating pumping to delay Raman onset.",
+            "Automated measurements (M², power stability, safety); Python/TeraTerm tools for remote operators.",
+            "Coordinated electronics engineers and technicians; weekly customer meetings, specifications, demonstrations."
+          ],
+          "fr": [
+            "Conception, fabrication et caractérisation de lasers fibrés continus haute puissance de 10, 20 et 100 W (20 W PM @1060 nm, 100 W @1040 nm).",
+            "Montée en puissance : Cladding Power Strippers, TMI, optimisation de la multimodalité, High Order Modes.",
+            "MOPA multi-étages et pompage contra-propagatif pour retarder le Raman.",
+            "Mesures automatisées (M², stabilité de puissance, sécurité) ; outils Python/TeraTerm pour opérateurs distants.",
+            "Coordination d’électroniciens et de techniciens ; réunions hebdomadaires, spécifications et démonstrations clients."
+          ]
+        },
+        "tags": [
+          "fiber-lasers",
+          "engineering",
+          "Python"
+        ]
+      },
+      {
+        "id": "ixblue-intern",
+        "title": {
+          "en": "Intern",
+          "fr": "Stagiaire"
+        },
+        "company": "iXblue",
+        "location": "Lannion, France",
+        "startDate": "07/2019",
+        "endDate": "08/2019",
+        "logos": [
+          "/logos/ixblue-on-white.png"
+        ],
+        "description": {
+          "en": [
+            "Optimised PM and polarising fibre splicing by cross-correlation profiles (Fujikura FSM-100P+).",
+            "Automatic PM fibre axis recognition by image processing (MATLAB)."
+          ],
+          "fr": [
+            "Soudure de fibres PM et polarisantes optimisée par profils de corrélation croisée (Fujikura FSM-100P+).",
+            "Reconnaissance automatique de l’axe des fibres PM par traitement d’images (MATLAB)."
+          ]
+        },
+        "tags": [
+          "fiber-optics",
+          "MATLAB",
+          "image-processing"
+        ]
+      },
+      {
+        "id": "odd-jobs",
+        "title": {
+          "en": "Odd Jobs & Student Jobs",
+          "fr": "Petits boulots & jobs étudiants"
+        },
+        "company": "McDonald’s · Géant Casino · Université Rennes 1 · …",
+        "location": "France",
+        "startDate": "07/2020",
+        "endDate": "11/2025",
+        "logos": [
+          "/logos/mcdonalds.png",
+          "/logos/geant-casino.png"
+        ],
+        "description": {
+          "en": [
+            "Supermarket temp work (Good Interim, Serva Group) — shelf stacking, 2025.",
+            "Géant Casino — cashier, 2025.",
+            "McDonald’s — crew member, 2023–2025.",
+            "La Bisquine — waiter, 2023.",
+            "Université Rennes 1 — library assistant, 2021–2023.",
+            "The New Ice Club — waiter, 2021.",
+            "Mousse Technique du Nord — production worker (mattresses), 2020."
+          ],
+          "fr": [
+            "Intérim en grande distribution (Good Interim, Serva Group) — mise en rayon, 2025.",
+            "Géant Casino — caissier, 2025.",
+            "McDonald’s — employé polyvalent, 2023-2025.",
+            "La Bisquine — serveur, 2023.",
+            "Université Rennes 1 — assistant bibliothécaire, 2021-2023.",
+            "The New Ice Club — serveur, 2021.",
+            "Mousse Technique du Nord — ouvrier de production (matelas), 2020."
+          ]
+        },
+        "tags": [
+          "versatility",
+          "customer-service",
+          "teamwork"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "phd-telecom",
+        "degree": {
+          "en": "PhD in Coherent Optical Telecommunications",
+          "fr": "Doctorat en télécommunications optiques cohérentes"
+        },
+        "institution": "Télécom Paris, Institut Polytechnique de Paris",
+        "location": "Palaiseau, France",
+        "startDate": "04/2022",
+        "endDate": "09/2025",
+        "logo": "/logos/telecom-paris-2019.png",
+        "description": {
+          "en": [
+            "Thesis: Enhanced monitoring solutions for optical fiber networks",
+            "Signal processing, nonlinear effects, channel equalisation"
+          ],
+          "fr": [
+            "Thèse : Solutions de surveillance avancée des réseaux optiques",
+            "Traitement du signal, effets non linéaires, égalisation de canal"
+          ]
+        }
+      },
+      {
+        "id": "enssat-engineering",
+        "degree": {
+          "en": "Engineering Diploma in Optics and Photonics",
+          "fr": "Diplôme d’ingénieur en optique et photonique"
+        },
+        "institution": "ENSSAT (École nationale supérieure des sciences appliquées et de technologie)",
+        "location": "Lannion, France",
+        "startDate": "09/2017",
+        "endDate": "08/2021",
+        "logo": "/logos/enssat.png",
+        "description": {
+          "en": [
+            "Specialisation in optics and photonics",
+            "Lasers, guided-wave propagation, optical telecommunications"
+          ],
+          "fr": [
+            "Spécialisation en optique et photonique",
+            "Lasers, propagation guidée, télécommunications optiques"
+          ]
+        }
+      }
+    ],
+    "skills": [
+      {
+        "category": {
+          "en": "Optics & Photonics",
+          "fr": "Optique & photonique"
+        },
+        "items": [
+          {
+            "en": "Fibre lasers",
+            "fr": "Lasers à fibre"
+          },
+          {
+            "en": "Nanosecond pulsed lasers",
+            "fr": "Lasers impulsionnels nanoseconde"
+          },
+          {
+            "en": "Nonlinear effects (Raman, Kerr, FWM, MI)",
+            "fr": "Effets non linéaires (Raman, Kerr, FWM, MI)"
+          },
+          {
+            "en": "Cleanroom rack integration",
+            "fr": "Intégration de racks en salle blanche"
+          },
+          {
+            "en": "Electrical safety and insulation tests",
+            "fr": "Sécurité électrique et tests d’isolement"
+          },
+          {
+            "en": "Coherent optical communications",
+            "fr": "Communications optiques cohérentes"
+          },
+          {
+            "en": "DSP",
+            "fr": "Traitement numérique du signal"
+          },
+          {
+            "en": "Channel equalisation",
+            "fr": "Égalisation de canal"
+          },
+          {
+            "en": "Optical simulation",
+            "fr": "Simulation optique"
+          },
+          {
+            "en": "Beam alignment",
+            "fr": "Alignement de faisceaux"
+          },
+          {
+            "en": "PM fibre splicing",
+            "fr": "Soudure de fibres à maintien de polarisation"
+          },
+          {
+            "en": "Metrology",
+            "fr": "Métrologie"
+          },
+          {
+            "en": "High-power handling & safety",
+            "fr": "Manipulation des fortes puissances & sécurité"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Programming languages",
+          "fr": "Langages de programmation"
+        },
+        "items": [
+          "Python",
+          "MATLAB",
+          "LaTeX"
+        ]
+      },
+      {
+        "category": {
+          "en": "Directing AI agents",
+          "fr": "Conduite d’agents IA"
+        },
+        "items": [
+          "Claude Code",
+          "Codex CLI",
+          {
+            "en": "Writer/critic loops (Claude writes, Codex critiques)",
+            "fr": "Boucles auteur/critique (Claude écrit, Codex critique)"
+          },
+          {
+            "en": "Consumption measurement (tokens, bytes, quota windows)",
+            "fr": "Mesure de la consommation (jetons, octets, fenêtres de quota)"
+          },
+          {
+            "en": "Static audit of standalone HTML apps",
+            "fr": "Audit statique d’applications HTML autonomes"
+          },
+          {
+            "en": "Single-source agent instructions (AGENTS.md = CLAUDE.md)",
+            "fr": "Consignes d’agents à source unique (AGENTS.md = CLAUDE.md)"
+          },
+          {
+            "en": "MCP (Token Meter, third-party server)",
+            "fr": "MCP (Token Meter, serveur tiers)"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Tools",
+          "fr": "Outils"
+        },
+        "items": [
+          "Git",
+          "Linux",
+          "SolidWorks"
+        ]
+      },
+      {
+        "category": {
+          "en": "Scientific computing",
+          "fr": "Calcul scientifique"
+        },
+        "items": [
+          {
+            "en": "Machine learning (scikit-learn, PyTorch)",
+            "fr": "Apprentissage automatique (scikit-learn, PyTorch)"
+          },
+          {
+            "en": "Data analysis",
+            "fr": "Analyse de données"
+          },
+          {
+            "en": "Numerical simulation",
+            "fr": "Simulation numérique"
+          },
+          {
+            "en": "Image processing",
+            "fr": "Traitement d’images"
+          }
+        ]
+      },
+      {
+        "id": "product-management",
+        "category": {
+          "en": "Product management",
+          "fr": "Gestion produit"
+        },
+        "items": [
+          {
+            "en": "Specifications with customers",
+            "fr": "Cahiers des charges avec les clients"
+          },
+          {
+            "en": "RFQ & procurement",
+            "fr": "Appels d’offres & approvisionnements"
+          },
+          {
+            "en": "Product and component specifications with suppliers",
+            "fr": "Spécifications produits et composants avec les fournisseurs"
+          },
+          {
+            "en": "Production and customer-return tracking",
+            "fr": "Suivi de production et des retours clients"
+          },
+          {
+            "en": "Import/export customs",
+            "fr": "Douane import/export"
+          },
+          {
+            "en": "Carrier selection (rates, fuel surcharge)",
+            "fr": "Choix des transporteurs (tarifs, surcharge carburant)"
+          },
+          {
+            "en": "Research tax credit (Frascati, Oslo manuals)",
+            "fr": "Crédit d’impôt recherche (manuels de Frascati, d’Oslo)"
+          },
+          {
+            "en": "Trade shows & conferences",
+            "fr": "Salons & conférences"
+          },
+          {
+            "en": "Onboarding & training",
+            "fr": "Accueil & formation des nouveaux arrivants"
+          }
+        ]
+      },
+      {
+        "id": "languages",
+        "category": {
+          "en": "Languages",
+          "fr": "Langues"
+        },
+        "items": [
+          {
+            "en": "French (native)",
+            "fr": "Français (langue maternelle)"
+          },
+          {
+            "en": "English (B2)",
+            "fr": "Anglais (B2)"
+          }
+        ]
+      },
+      {
+        "category": {
+          "en": "Soft skills",
+          "fr": "Compétences humaines"
+        },
+        "items": [
+          {
+            "en": "Determination",
+            "fr": "Détermination"
+          },
+          {
+            "en": "Rigour",
+            "fr": "Rigueur"
+          },
+          {
+            "en": "Teaching skills",
+            "fr": "Pédagogie"
+          }
+        ]
+      }
+    ],
+    "certifications": [],
+    "publications": [],
+    "engagements": [
+      {
+        "id": "reviewer-jlt",
+        "title": {
+          "en": "Reviewer, Journal of Lightwave Technology and Optical Fiber Technology",
+          "fr": "Relecteur, Journal of Lightwave Technology et Optical Fiber Technology"
+        },
+        "description": {
+          "en": "Peer review of articles applying artificial intelligence to optical communications, 2023–2025.",
+          "fr": "Relecture d’articles appliquant l’intelligence artificielle aux communications optiques, 2023-2025."
+        }
+      },
+      {
+        "id": "phd-rep",
+        "title": {
+          "en": "PhD Students’ Representative",
+          "fr": "Délégué des doctorants"
+        },
+        "description": {
+          "en": "Legal and psychological support for PhD students (2023–2024); survey and 15-page report in November 2024.",
+          "fr": "Soutien juridique et psychologique des doctorants (2023-2024) ; sondage et rapport de 15 pages en novembre 2024."
+        }
+      },
+      {
+        "id": "outreach",
+        "title": {
+          "en": "Science Outreach: The Golden Ratio and Penrose Tiling",
+          "fr": "Vulgarisation scientifique : le nombre d’or et le pavage de Penrose"
+        },
+        "description": {
+          "en": "Sublimaths club, December 2023: secondary-school pupils go from the Fibonacci sequence to Penrose tilings they build themselves; materials on Zenodo.",
+          "fr": "Club Sublimaths, décembre 2023 : collégiens et lycéens vont de la suite de Fibonacci aux pavages de Penrose, qu’ils construisent ; support sur Zenodo."
+        }
+      },
+      {
+        "id": "esf-president",
+        "title": {
+          "en": "President, Enssat Sans Frontières (Student Association)",
+          "fr": "Président, Enssat Sans Frontières (association étudiante)"
+        },
+        "description": {
+          "en": "Electrifying a secondary school in Togo, school supplies for Senegal; tutoring, intergenerational activities (Lannion, 2018–2020).",
+          "fr": "Électrification d’un lycée au Togo, fournitures scolaires au Sénégal ; soutien scolaire, activités intergénérationnelles (Lannion, 2018-2020)."
+        }
+      },
+      {
+        "id": "international-students",
+        "title": {
+          "en": "Welcome and Support for International Students",
+          "fr": "Accueil et soutien des étudiants internationaux"
+        },
+        "description": {
+          "en": "At ENSSAT: help with administrative and legal procedures (2019–2021).",
+          "fr": "À l’ENSSAT : aide aux démarches administratives et juridiques (2019-2021)."
+        }
+      },
+      {
+        "id": "jwoc-2023",
+        "title": {
+          "en": "Junior Committee, JWOC 2023",
+          "fr": "Comité junior, JWOC 2023"
+        },
+        "description": {
+          "en": "5th Junior Conference on Wireless and Optical Communications (Télécom Paris, 6 October 2023): organisation, website and submissions, paper selection, speaker invitations.",
+          "fr": "5e Junior Conference on Wireless and Optical Communications (Télécom Paris, 6 octobre 2023) : organisation, site et soumissions, sélection des articles, invitation des orateurs."
+        }
+      },
+      {
+        "id": "ltci-environment",
+        "title": {
+          "en": "LTCI Working Group on Environmental Impact, 2023",
+          "fr": "Groupe de réflexion sur l’impact environnemental de la recherche au LTCI, 2023"
+        },
+        "description": {
+          "en": "At the LTCI, my PhD laboratory: measuring this impact (carbon footprint, computing hardware consumption) and setting collective objectives.",
+          "fr": "Au LTCI, mon laboratoire de thèse : mesurer cet impact (empreinte carbone, consommation du matériel informatique) et fixer des objectifs collectifs."
+        }
+      }
+    ],
+    "references": []
+  },
+  "headline": {
+    "fr": "Ingénieur photonicien · Product Line Manager · lasers fibrés et bancs de diagnostic",
+    "en": "Photonics engineer · product line manager · fibre lasers and diagnostic benches"
+  },
+  "pitch": {
+    "fr": "Ingénieur photonicien, docteur de Télécom Paris, je suis depuis février 2026 responsable technique de deux lignes de produits (lasers fibrés haute puissance, sources à faible largeur de raie), de l’étude à la production. Ma spécialité : les lasers fibrés impulsionnels de forte puissance. En moins de six mois, parti de zéro, j’ai mis sur pied un banc de diagnostic et le logiciel qui le pilote, jusqu’à leur déploiement en production délocalisée.",
+    "en": "A photonics engineer with a PhD from Télécom Paris, since February 2026 I have held technical ownership of two product lines (high-power fibre lasers, narrow-linewidth sources), from design to production. My specialty is high-power pulsed fibre lasers. In under six months, starting from scratch, I built a diagnostic bench and the software that drives it, through to their deployment in offshore production."
+  },
+  "highlights": [
+    {
+      "id": "diagnostic-bench",
+      "value": {
+        "fr": "< 6 mois",
+        "en": "< 6 months"
+      },
+      "label": {
+        "fr": "pour monter de zéro un banc de diagnostic laser et son logiciel, jusqu’à la production délocalisée",
+        "en": "to build a laser diagnostic bench and its software from scratch, through to offshore production"
+      }
+    },
+    {
+      "id": "fibre-laser",
+      "value": "100 W",
+      "label": {
+        "fr": "plusieurs lasers et amplificateurs fibrés de cette puissance, continus et impulsionnels",
+        "en": "several fibre lasers and amplifiers at this power, CW and pulsed"
+      }
+    },
+    {
+      "id": "peak-power",
+      "value": "30 kW",
+      "label": {
+        "fr": "de puissance crête, lasers fibrés impulsionnels en régime nanoseconde",
+        "en": "peak power, pulsed fibre lasers in the nanosecond regime"
+      }
+    },
+    {
+      "id": "product-lines",
+      "value": "2",
+      "label": {
+        "fr": "lignes de produits sous ma responsabilité technique",
+        "en": "product lines under my technical ownership"
+      }
+    }
+  ],
+  "photonics": {
+    "areas": [
+      {
+        "id": "diagnostic-bench",
+        "title": {
+          "fr": "Diagnostic laser : banc et logiciel",
+          "en": "Laser diagnostics: bench and software"
+        },
+        "points": {
+          "fr": [
+            "Monté de zéro en moins de six mois et déployé en production délocalisée : un banc de diagnostic des lasers impulsionnels et en espace libre, qui mesure à la fois puissance, impulsion et spectre.",
+            "Un logiciel pilote le laser et l’ensemble des instruments : campagnes de mesure automatisées en courant et en paramètres du laser, par routines prédéfinies ou composées à la demande.",
+            "Analyse automatique des sources : suivi fin de la puissance et de la longueur d’onde, pics du spectre attribués à leur origine physique (ASE, instabilité de modulation, effet Kerr, mélange à quatre ondes, diffusion Raman et sa proportion)."
+          ],
+          "en": [
+            "Built from scratch in under six months and deployed in offshore production: a diagnostic bench for pulsed and free-space lasers, measuring power, pulse and spectrum at once.",
+            "Software drives the laser and every instrument: automated measurement campaigns over drive current and laser settings, through predefined or custom-built routines.",
+            "Automatic source analysis: fine tracking of power and wavelength, spectral peaks traced to their physical origin (ASE, modulation instability, Kerr effect, four-wave mixing, Raman scattering and its share)."
+          ]
+        },
+        "more": "tools"
+      },
+      {
+        "id": "fibre-lasers",
+        "title": {
+          "fr": "Lasers fibrés",
+          "en": "Fibre lasers"
+        },
+        "points": {
+          "fr": [
+            "Conception, fabrication et caractérisation de lasers et amplificateurs fibrés haute puissance, continus et impulsionnels nanoseconde : de 10 à 100 W moyens, jusqu’à 30 kW crête, formats compacts à 3 kW crête.",
+            "Montée en puissance : Cladding Power Strippers, TMI, modes d’ordre élevé ; MOPA multi-étages, pompage contra-propagatif contre le Raman.",
+            "Responsable technique de deux lignes : haute puissance, faible largeur de raie."
+          ],
+          "en": [
+            "Design, fabrication and characterisation of high-power fibre lasers and amplifiers, CW and nanosecond pulsed: 10 to 100 W average, up to 30 kW peak, compact formats at 3 kW peak.",
+            "Power scaling: cladding power strippers, TMI, high-order modes; multi-stage MOPA, counter-propagating pumping against Raman.",
+            "Technical owner of two lines: high power, narrow linewidth."
+          ]
+        },
+        "more": "experience"
+      },
+      {
+        "id": "integration-safety",
+        "title": {
+          "fr": "Intégration, thermique et sécurité",
+          "en": "Integration, thermal and safety"
+        },
+        "points": {
+          "fr": [
+            "Montage mécanique et électrique de racks laser en salle blanche, sous exigences de propreté, de sécurité laser et de sécurité électrique.",
+            "Sécurité électrique des racks (dispositifs de protection, câblage, circuit) et essais électriques, dont l’isolement ; gestion thermique des formats compacts."
+          ],
+          "en": [
+            "Mechanical and electrical assembly of laser racks in a cleanroom, under cleanliness, laser-safety and electrical-safety requirements.",
+            "Electrical safety of the racks (protective devices, wiring, circuit) and electrical tests, insulation included; thermal management of compact formats."
+          ]
+        },
+        "more": "experience"
+      },
+      {
+        "id": "bragg-dfb",
+        "title": {
+          "fr": "Réseaux de Bragg et lasers DFB",
+          "en": "Bragg gratings and DFB lasers"
+        },
+        "points": {
+          "fr": [
+            "Simulation de lasers DFB fibrés : réseaux de Bragg uniformes, à saut de phase, chirpés, apodisés ; déformation, température ; spectre, RIN, SMSR, borne de largeur de raie.",
+            "Cinq codes publics portés en Python au bit près, puis réunis en un socle (pyfbg) ; la justesse se mesure contre des calculs en précision étendue."
+          ],
+          "en": [
+            "Fibre DFB laser simulation: uniform, phase-shifted, chirped, apodised Bragg gratings; strain, temperature; spectrum, RIN, SMSR, linewidth bound.",
+            "Five public codes ported to Python bit for bit, then merged into one core (pyfbg); accuracy is measured against extended-precision computations."
+          ]
+        },
+        "figures": [
+          {
+            "src": "/screenshots/fbg-dfb-phase-shift.png",
+            "caption": {
+              "en": "π phase shift: reflection from the Python core (blue) on the Octave original’s points; right, the dip on a 40-times finer grid.",
+              "fr": "Saut de phase π : réflexion du socle Python (bleu) sur les points de l’original Octave ; à droite, le creux sur une grille 40 fois plus fine."
+            }
+          },
+          {
+            "src": "/screenshots/fbg-dfb-chirped.png",
+            "caption": {
+              "en": "Chirped grating: reflection (50 and 8192 sections) against the Octave original; group delay of opposite slope (phase read from the other end).",
+              "fr": "Réseau chirpé : réflexion (50 et 8192 sections) face à l’original Octave ; retard de groupe de pente opposée (phase lue depuis l’autre bout)."
+            }
+          }
+        ]
+      },
+      {
+        "id": "fibres-simulation",
+        "title": {
+          "fr": "Fibres spéciales et simulation",
+          "en": "Special fibres and simulation"
+        },
+        "points": {
+          "fr": [
+            "Soudure de fibres PM et polarisantes, reconnaissance d’axe par traitement d’images (iXblue, 2019).",
+            "En cours : un cœur commun de simulation (propagation en fibre, transmission cohérente), vérifié contre les originaux."
+          ],
+          "en": [
+            "Splicing PM and polarising fibres, axis recognition by image processing (iXblue, 2019).",
+            "In progress: a common simulation core (fibre propagation, coherent transmission), checked against the originals."
+          ]
+        },
+        "more": "tools"
+      },
+      {
+        "id": "coherent-communications",
+        "title": {
+          "fr": "Communications optiques cohérentes",
+          "en": "Coherent optical communications"
+        },
+        "points": {
+          "fr": [
+            "Thèse : surveiller une liaison depuis le signal reçu (puissance, polarisation, bruit de phase laser).",
+            "Profil longitudinal de puissance par effet Kerr et dispersion (OECC 2023).",
+            "Égaliseurs FIR adaptatifs, perte de Kullback–Leibler (ECOC 2024, JLT 2025)."
+          ],
+          "en": [
+            "PhD: monitoring a link from the received signal (power, polarisation, laser phase noise).",
+            "Longitudinal power profile from the Kerr effect and dispersion (OECC 2023).",
+            "Adaptive FIR equalisers with a Kullback–Leibler loss (ECOC 2024, JLT 2025)."
+          ]
+        },
+        "more": "research"
+      }
+    ]
+  },
+  "product": {
+    "areas": [
+      {
+        "id": "specifications",
+        "title": {
+          "fr": "Spécifications et fournisseurs",
+          "en": "Specifications and suppliers"
+        },
+        "points": {
+          "fr": [
+            "Spécifications produits et composants établies avec les fournisseurs ; appels d’offres, approvisionnements, salons.",
+            "Du composant au produit : nomenclatures, codification, produits voisins, fiches techniques, réunis dans mon hub design-to-test."
+          ],
+          "en": [
+            "Product and component specifications agreed with suppliers; requests for quotation, procurement, trade shows.",
+            "From component to product: bills of materials, product codes, similar products, datasheets, gathered in my design-to-test hub."
+          ]
+        },
+        "more": "tools"
+      },
+      {
+        "id": "production-follow-up",
+        "title": {
+          "fr": "Suivi de production et retours clients",
+          "en": "Production and customer returns"
+        },
+        "points": {
+          "fr": [
+            "Tableaux de bord de production : où en sont les assemblages et les tests de chaque produit.",
+            "Non-conformités tirées des fiches suiveuses ; un retour client crée d’un coup arborescence, fiche et étiquette."
+          ],
+          "en": [
+            "Production dashboards: where each product stands in assembly and testing.",
+            "Non-conformities read from the routing sheets; a customer return creates its folders, sheet and label in one go."
+          ]
+        },
+        "more": "tools"
+      },
+      {
+        "id": "shipping",
+        "title": {
+          "fr": "Expédition et douane",
+          "en": "Shipping and customs"
+        },
+        "points": {
+          "fr": [
+            "Outil de choix du transporteur express : zones, tarifs et surcharge carburant comparés pour chaque envoi, à l’export, à l’import ou entre pays tiers.",
+            "Frais de douane intégrés au coût réel d’un envoi."
+          ],
+          "en": [
+            "Express carrier selection tool: zones, rates and fuel surcharge compared for each shipment, for export, import or between third countries.",
+            "Customs fees included in the real cost of a shipment."
+          ]
+        },
+        "more": "tools"
+      },
+      {
+        "id": "research-tax-credit",
+        "title": {
+          "fr": "Crédit d’impôt recherche",
+          "en": "Research tax credit"
+        },
+        "points": {
+          "fr": [
+            "Montage des dossiers de crédit d’impôt recherche : qualification des travaux en R&D (manuel de Frascati) ou en innovation (manuel d’Oslo)."
+          ],
+          "en": [
+            "Preparing French research tax credit (CIR) files: classifying work as R&D (Frascati Manual) or innovation (Oslo Manual)."
+          ]
+        }
+      }
+    ]
+  },
+  "agentic": {
+    "title": {
+      "fr": "Conduite d’agents IA de code",
+      "en": "Directing AI coding agents"
+    },
+    "intro": {
+      "fr": "Une dizaine d’agents de code (Claude Code, Codex) écrivent et entretiennent chaque jour mon outillage, avec ses contrôles : test vu en échec avant la correction, en-têtes normalisés, hygiène quotidienne sans agent. Leurs consignes viennent d’une source unique.",
+      "en": "About ten coding agents (Claude Code, Codex) write and maintain my tooling every day, with its checks: a test seen failing before the fix, standard headers, a daily hygiene pass without agents. Their instructions come from a single source."
+    },
+    "systems": [
+      {
+        "id": "consumption-monitoring",
+        "name": {
+          "fr": "Mesure de la consommation",
+          "en": "Consumption monitoring"
+        },
+        "body": {
+          "fr": "agent-monitoring.py lit les journaux de Claude Code et de Codex (jetons, cache, coût estimé) et sonde à part, avec ss sans root, les octets TCP réels de chaque processus, non proportionnels aux jetons ; un module verify confronte ces comptes à /usage. Recoupé avec Token Meter, mon lecteur Codex a révélé deux défauts, dont la correction a baissé de 6,6 % le total des jetons de sortie Codex.",
+          "en": "agent-monitoring.py reads the Claude Code and Codex logs (tokens, cache, estimated cost) and separately samples, with ss and without root, each process’s real TCP bytes, not proportional to tokens; a verify module checks these counts against /usage. Token Meter exposed two faults in my Codex reader; fixing them cut the Codex output-token total by 6.6%."
+        },
+        "figures": [
+          {
+            "value": "343/343",
+            "label": {
+              "fr": "fichiers de session lus en entier et archivés (250 Claude, 93 Codex)",
+              "en": "session files read in full and archived (250 Claude, 93 Codex)"
+            }
+          },
+          {
+            "value": "19/19",
+            "label": {
+              "fr": "sessions aux jetons de sortie égaux, au jeton près, à ceux d’un compteur indépendant",
+              "en": "sessions whose output tokens match an independent counter to the exact token"
+            }
+          },
+          {
+            "value": "6",
+            "label": {
+              "fr": "agents au plus en même temps sur un poste, sous-agents compris",
+              "en": "agents at most at once on one machine, sub-agents included"
+            }
+          }
+        ]
+      },
+      {
+        "id": "html-audit",
+        "name": {
+          "fr": "Audit statique d’applications HTML autonomes",
+          "en": "Static audit of single-file HTML apps"
+        },
+        "body": {
+          "fr": "Un auditeur Python, bibliothèque standard seule, contrôle structure, pipeline, sorties DOM, documentation et frontière confidentialité/hors ligne, en publiant d’abord la part du fichier réellement analysée. Son verdict JSON porte sa portée et trois réserves (not_covered, not_understood, not_proven) ; un lecteur minimal, indépendant de l’outil, le recalcule.",
+          "en": "A Python auditor, standard library only, checks structure, pipeline, DOM outputs, documentation and the privacy/offline boundary, first publishing the share of the file it actually analysed. Its JSON verdict carries its scope and three reservations (not_covered, not_understood, not_proven); a minimal reader independent of the tool recomputes it."
+        },
+        "figures": [
+          {
+            "value": "45",
+            "label": {
+              "fr": "règles de détection, en catalogue exporté : « rien trouvé » n’est pas « pas cherché »",
+              "en": "detection rules in an exported catalogue: ‘nothing found’ is not ‘not looked for’"
+            }
+          },
+          {
+            "value": "97 %",
+            "label": {
+              "fr": "d’un fichier qu’une version antérieure ignorait en silence (corrigé)",
+              "en": "of one file that an earlier version silently skipped (since fixed)"
+            }
+          },
+          {
+            "value": "4",
+            "label": {
+              "fr": "issues du lecteur indépendant : cohérent, contradiction, refus de classer, panne",
+              "en": "outcomes of the independent reader: consistent, contradiction, refusal to classify, failure"
+            }
+          }
+        ]
+      },
+      {
+        "id": "orchestrator",
+        "name": {
+          "fr": "Orchestrateur Claude ↔ Codex",
+          "en": "Claude ↔ Codex orchestrator"
+        },
+        "body": {
+          "fr": "Un moteur Python associe deux agents de fournisseurs différents : Codex cadre et découpe la demande, Claude rédige, les tests tournent confinés (écriture limitée au projet, réseau coupé), Codex critique. Registre des points, plafond de tours, règles d’arrêt, passation expliquée, tableau de bord HTML ; un seul moteur pour Linux et Windows.",
+          "en": "A Python engine pairs agents from two providers: Codex frames and splits the request, Claude writes, the tests run confined (writes limited to the project, network off), Codex critiques. A register of points, a turn ceiling, stop rules, an explained hand-over, an HTML dashboard; one engine for Linux and Windows."
+        },
+        "figures": [
+          {
+            "value": "853",
+            "label": {
+              "fr": "tests du moteur, 0 échec (6 octobre 2026)",
+              "en": "engine tests, 0 failures (6 October 2026)"
+            }
+          },
+          {
+            "value": "3/3",
+            "label": {
+              "fr": "essais convergents : dix défauts semés, tous corrigés, 0 lecture hors périmètre",
+              "en": "trials converged: ten seeded defects, all fixed, 0 reads outside the scope"
+            }
+          }
+        ]
+      },
+      {
+        "id": "daily-hygiene",
+        "name": {
+          "fr": "Contrôle quotidien sans agent",
+          "en": "Daily check without agents"
+        },
+        "body": {
+          "fr": "hygiene/daily.py tourne chaque matin à 06:40 (timer systemd utilisateur), sans agent. Il réutilise les outils des dépôts et relit leurs résultats, jusqu’aux fichiers de prix qu’un git add -A emporterait et à l’égalité de chaque fichier de consignes avec sa construction depuis rules/.",
+          "en": "hygiene/daily.py runs every morning at 06:40 (systemd user timer), without agents. It reuses the repositories’ own tools and reads their results back, down to price files a git add -A would pick up and whether each instruction file equals its build from rules/."
+        },
+        "figures": [
+          {
+            "value": "7",
+            "label": {
+              "fr": "familles de contrôles : écart avec le poste Windows, noms, en-têtes, journaux de modifications, fichiers de prix, cartes, consignes",
+              "en": "families of checks: gap with the Windows machine, names, headers, changelogs, price files, maps, instructions"
+            }
+          },
+          {
+            "value": "455",
+            "label": {
+              "fr": "constats à la première passe, chacun avec dépôt, contrôle, règle et fichier",
+              "en": "findings on the first pass, each with repository, check, rule and file"
+            }
+          }
+        ]
+      },
+      {
+        "id": "single-source-instructions",
+        "name": {
+          "fr": "Consignes des agents : une seule source",
+          "en": "Agent instructions from one source"
+        },
+        "body": {
+          "fr": "CLAUDE.md et AGENTS.md (machine et six dépôts) ne s’éditent plus à la main : agentmon/instructions.py les construit, avec les compétences à la demande, depuis rules/, où chaque règle est écrite une fois, et en entier, car Codex ne suit aucun lien. instructions check rend 0 si le disque égale la construction ; instructions write attend mon accord.",
+          "en": "CLAUDE.md and AGENTS.md (machine-wide and in six repositories) are no longer edited by hand: agentmon/instructions.py builds them, with the on-demand skills, from rules/, where each rule is written once, and in full, since Codex follows no links. instructions check returns 0 when the disk equals the build; instructions write waits for my approval."
+        },
+        "figures": [
+          {
+            "value": "12",
+            "label": {
+              "fr": "contradictions résolues par écrit entre consignes recopiées (environ 27 règles, 200 copies)",
+              "en": "contradictions resolved in writing between copied instructions (about 27 rules, 200 copies)"
+            }
+          },
+          {
+            "value": "17",
+            "label": {
+              "fr": "règles de nommage et de rangement à identifiants stables",
+              "en": "naming and layout rules with stable identifiers"
+            }
+          },
+          {
+            "value": "14 489 → 2 367",
+            "label": {
+              "fr": "fichiers d’outillage avant et après un rangement journalisé, réversible (6 octobre 2026)",
+              "en": "tooling files before and after a logged, reversible tidy-up (6 October 2026)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "shared-libraries",
+        "name": {
+          "fr": "Bibliothèques partagées et index des scripts",
+          "en": "Shared libraries and script index"
+        },
+        "body": {
+          "fr": "Cinq paquets Python partagés (jsvar, cellval, wbpeek, pdfpeek, texbuild), testés contre leur contrat et exposés par un .pth réversible : leur présence se vérifie par l’import, pas par pip. Les scripts ponctuels vont dans sandbox-disposable/, où la règle les veut datés et ouverts par un en-tête d’intention ; un indexeur les recense.",
+          "en": "Five shared Python packages (jsvar, cellval, wbpeek, pdfpeek, texbuild), tested against their contract and exposed through a reversible .pth file: their presence is checked by import, not pip. One-off scripts go into sandbox-disposable/, where the rule wants them dated, with a purpose header; an indexer records them."
+        },
+        "figures": [
+          {
+            "value": "5",
+            "label": {
+              "fr": "bibliothèques partagées, chacune avec un contrat écrit avant son code",
+              "en": "shared libraries, each with a contract written before its code"
+            }
+          },
+          {
+            "value": "5 220",
+            "label": {
+              "fr": "scripts ponctuels recensés sans copie de leur code (11 novembre 2026)",
+              "en": "one-off scripts indexed without copying their code (11 November 2026)"
+            }
+          },
+          {
+            "value": "110",
+            "label": {
+              "fr": "d’entre eux importent un composant partagé : le réemploi réel",
+              "en": "of them import a shared component: the actual reuse"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tickets",
+        "name": {
+          "fr": "Tickets : chaque demande, sa preuve",
+          "en": "Tickets: every request, its evidence"
+        },
+        "body": {
+          "fr": "agent-monitoring.py ticket consigne chaque demande d’outillage : identifiant unique entre postes (T-AAAAMMJJ-<poste><NN>), date, objet, pièces jointes (chemin, taille, SHA-256, sans copie). Journal en ajout seul ; l’outil refuse toute clôture sans texte de preuve (commit, fichier).",
+          "en": "agent-monitoring.py ticket records every tooling request: an identifier unique across machines (T-YYYYMMDD-<machine><NN>), date, subject, attachments (path, size, SHA-256, no copy). Append-only log; the tool refuses any closure without an evidence text (commit, file)."
+        },
+        "figures": [
+          {
+            "value": "60/68",
+            "label": {
+              "fr": "tickets clos avec leur preuve, 8 ouverts",
+              "en": "tickets closed with their evidence, 8 open"
+            }
+          }
+        ]
+      },
+      {
+        "id": "context-study",
+        "name": {
+          "fr": "Étude de la fenêtre de contexte",
+          "en": "Context-window study"
+        },
+        "body": {
+          "fr": "Avant de toucher au harnais, j’ai fait mesurer par un agent ce qui remplit la catégorie « Messages » du contexte de Claude Code : écriture de l’agent 26 %, lectures 23 %, raisonnement 22 %, injections du harnais 13 %. La taille donnée par l’API concorde à 0,7 % près avec /context ; la répartition, estimée, est contrôlée sur une moitié des sessions mise de côté (erreur médiane 13 %).",
+          "en": "Before touching the harness, I had an agent measure what fills the ‘Messages’ category of Claude Code’s context: agent writing 26%, reads 23%, reasoning 22%, harness injections 13%. The size reported by the API matches /context within 0.7%; the split, estimated, is checked on a held-out half of the sessions (median error 13%)."
+        },
+        "figures": [
+          {
+            "value": "200",
+            "label": {
+              "fr": "sessions et 6 740 appels au modèle, du 31 août au 8 octobre 2026",
+              "en": "sessions and 6,740 model calls, 31 August to 8 October 2026"
+            }
+          },
+          {
+            "value": "4 %",
+            "label": {
+              "fr": "part de la conversation dans « Messages »",
+              "en": "share of the conversation in ‘Messages’"
+            }
+          },
+          {
+            "value": "25 %",
+            "label": {
+              "fr": "sous-estimation de la première version, gardée comme fausse",
+              "en": "under-estimate of the first version, kept on record as wrong"
+            }
+          }
+        ]
+      },
+      {
+        "id": "manual",
+        "name": {
+          "fr": "Le manuel",
+          "en": "The manual"
+        },
+        "body": {
+          "fr": "Un livre et une édition courte (révisée le 9 octobre 2026), en français, non publiés. Cinq familles de règles : contrat (CTR), mesure (MES), audit (AUD), orchestration (ORC), corpus récupérable (RAG) ; chaque règle a déclencheur, preuve et limite, et les agents citent son identifiant sans paraphraser.",
+          "en": "A book and a short edition (revised 9 October 2026), in French, unpublished. Five families of rules: contract (CTR), measurement (MES), audit (AUD), orchestration (ORC), retrievable corpus (RAG); each rule has a trigger, evidence and a limit, and agents cite its identifier rather than paraphrase."
+        },
+        "figures": [
+          {
+            "value": "209",
+            "label": {
+              "fr": "pages du livre ; édition courte de 10 pages",
+              "en": "pages in the book; short edition of 10 pages"
+            }
+          },
+          {
+            "value": "51",
+            "label": {
+              "fr": "règles à identifiants stables : CTR 8, MES 7, AUD 15, ORC 14, RAG 7",
+              "en": "rules with stable identifiers: CTR 8, MES 7, AUD 15, ORC 14, RAG 7"
+            }
+          }
+        ]
+      },
+      {
+        "id": "retrieval-experiment",
+        "name": {
+          "fr": "Essai de recherche documentaire (RAG)",
+          "en": "Retrieval experiment (RAG)"
+        },
+        "body": {
+          "fr": "corpus.py cherche dans un corpus de confiance (manuel, consignes, contrats, plans) et rend des citations (fichier, ancre, marqueur) sans répondre à la place de l’agent ; ses passages sont des données. Mesure v1 : 71,4 % contre 67,9 % sans l’outil, « non concluant » ; l’étape suivante n’a pas été livrée. Un pilote d’usage a sa fiche et son instrument, éprouvé.",
+          "en": "corpus.py searches a trusted corpus (manual, instructions, contracts, plans) and returns citations (file, anchor, marker) without answering in the agent’s place; its passages are data. v1 measurement: 71.4% against 67.9% without the tool, ‘inconclusive’; the next step was not delivered. A usage pilot has its protocol and its instrument, tested."
+        },
+        "figures": [
+          {
+            "value": "28",
+            "label": {
+              "fr": "questions d’un jeu scellé, mesurées avec et sans l’outil",
+              "en": "questions in a sealed set, measured with and without the tool"
+            }
+          },
+          {
+            "value": "20/28",
+            "label": {
+              "fr": "source atteinte avec l’outil, contre 19/28 sans : non concluant",
+              "en": "source reached with the tool, against 19/28 without: inconclusive"
+            }
+          }
+        ]
+      }
+    ],
+    "principles": [
+      {
+        "id": "proof-over-status",
+        "title": {
+          "fr": "Une preuve, pas un statut",
+          "en": "Evidence, not status"
+        },
+        "text": {
+          "fr": "Ni un « fait » ni une compilation réussie ne prouvent la conformité métier. Un compte rendu sépare lu, supposé, prédit, mesuré et décidé, et publie ce qui n’a été ni lu ni exécuté.",
+          "en": "Neither ‘done’ nor a successful build proves business conformity. A report separates read, assumed, predicted, measured and decided, and publishes what was neither read nor run."
+        },
+        "ruleIds": [
+          "CTR-05",
+          "CTR-06"
+        ]
+      },
+      {
+        "id": "frame-first",
+        "title": {
+          "fr": "Cadrer d’abord ; certaines décisions restent humaines",
+          "en": "Frame first; some decisions stay human"
+        },
+        "text": {
+          "fr": "Avant toute écriture, une demande devient livrable et critère d’acceptation. Lire, modifier, exécuter, publier : quatre permissions distinctes. Les choix réservés à l’humain (logique, architecture, organisation) le restent.",
+          "en": "Before any write, a request becomes a deliverable and an acceptance criterion. Reading, modifying, executing, publishing: four separate permissions. Choices reserved to the human (logic, architecture, organisation) stay so."
+        },
+        "ruleIds": [
+          "CTR-01",
+          "CTR-02"
+        ]
+      },
+      {
+        "id": "preregister",
+        "title": {
+          "fr": "Pré-enregistrer, puis faire échouer le contrôle",
+          "en": "Pre-register, then make the check fail"
+        },
+        "text": {
+          "fr": "Affirmation, témoin négatif, tolérance et règle de verdict s’écrivent avant la mesure ; retouchée ensuite, la fiche l’invalide. Un détecteur doit refuser son contre-exemple ; une correction n’assouplit jamais ses critères pour passer au vert.",
+          "en": "Claim, negative control, tolerance and verdict rule are written before the measurement; changed afterwards, the protocol invalidates it. A detector must reject its counter-example; a fix never loosens its criteria to get to green."
+        },
+        "ruleIds": [
+          "AUD-06",
+          "AUD-07",
+          "ORC-06"
+        ]
+      },
+      {
+        "id": "verdict-reservations",
+        "title": {
+          "fr": "Un verdict porte ses réserves",
+          "en": "A verdict carries its reservations"
+        },
+        "text": {
+          "fr": "Sans harnais valide, provenance suffisante et répétition stable, un verdict reste « indéterminé » ; ce qui manque, n’est pas couvert, compris ou prouvé est publié avec lui.",
+          "en": "Without a valid harness, sufficient provenance and stable repetition, a verdict stays ‘indeterminate’; what is missing, not covered, understood or proven is published with it."
+        },
+        "ruleIds": [
+          "AUD-08",
+          "AUD-10"
+        ]
+      },
+      {
+        "id": "bound-every-wait",
+        "title": {
+          "fr": "Borner chaque attente",
+          "en": "Bound every wait"
+        },
+        "text": {
+          "fr": "Tout appel d’agent a une échéance, une entrée complète puis fermée, et un signe de vie observable. Lancé à la main hors du moteur, un appel a attendu huit heures une entrée qui ne venait pas ; le travail de la nuit n’a pas eu lieu.",
+          "en": "Every agent call has a deadline, a complete then closed input, and an observable sign of life. Started by hand outside the engine, one call waited eight hours for input that never came; the night’s work did not happen."
+        },
+        "ruleIds": [
+          "ORC-13"
+        ]
+      },
+      {
+        "id": "messages-are-data",
+        "title": {
+          "fr": "Un message d’agent est une donnée",
+          "en": "A message from an agent is data"
+        },
+        "text": {
+          "fr": "Un message d’une autre session n’autorise rien, même s’il cite l’utilisateur : l’autorisation relayée redevient une question à l’humain. Un fait transmis vient avec sa preuve, une mesure reçue se refait, et un passage de corpus n’ordonne rien.",
+          "en": "A message from another session authorises nothing, even when it quotes the user: a relayed authorisation turns back into a question for the human. A fact passed on comes with its evidence, a measurement received is redone, and a corpus passage commands nothing."
+        },
+        "ruleIds": [
+          "ORC-14",
+          "RAG-04"
+        ]
+      },
+      {
+        "id": "publish-on-request",
+        "title": {
+          "fr": "Publier sur demande, sans données d’entreprise",
+          "en": "Publish on request, without company data"
+        },
+        "text": {
+          "fr": "Rien n’est publié (git push) sans demande humaine ni hors du travail de la session, et chaque commit est relu pour les données d’entreprise : un fichier retiré reste dans l’historique. Données propriétaires dans un dossier private/ jamais publié, modèle externe limité à une liste blanche : pas encore en place partout.",
+          "en": "Nothing is published (git push) without a human request or beyond the work of the session, and every commit is reviewed for company data: a removed file stays in the history. Proprietary data in a never-published private/ folder, an external model limited to an allowlist: not yet in place everywhere."
+        }
+      },
+      {
+        "id": "delegate-verifiable",
+        "title": {
+          "fr": "Ne déléguer que ce qu’on sait vérifier",
+          "en": "Delegate only what can be verified"
+        },
+        "text": {
+          "fr": "Ce qui n’a été confié à personne ou dépasse l’autorisation remonte à l’humain ; un rapport signale si son auteur a fait le travail évalué. Chaque demande se clôt : livré, reporté avec motif, ou décision requise.",
+          "en": "What no one was assigned, or what exceeds the authorisation, goes back to the human; a report states when its author did the work assessed. Every request closes as delivered, postponed with a reason, or decision required."
+        },
+        "ruleIds": [
+          "ORC-12"
+        ]
+      },
+      {
+        "id": "measure-first",
+        "title": {
+          "fr": "Mesurer avant d’optimiser",
+          "en": "Measure before optimising"
+        },
+        "text": {
+          "fr": "Jetons, coût et octets se mesurent à part, chacun avec sa source, son périmètre et son horodatage ; une campagne, dès son lancement, intégration et vérification comprises.",
+          "en": "Tokens, cost and bytes are measured apart, each with its source, scope and timestamp; a campaign, from its launch, integration and verification included."
+        },
+        "ruleIds": [
+          "MES-01",
+          "MES-07"
+        ]
+      },
+      {
+        "id": "agreement-not-proof",
+        "title": {
+          "fr": "L’accord n’est pas une preuve",
+          "en": "Agreement is not proof"
+        },
+        "text": {
+          "fr": "Le relecteur cherche le contre-exemple le plus fort ; un lecteur indépendant du code vérifié recalcule le verdict depuis le document publié.",
+          "en": "The reviewer looks for the strongest counter-example; a reader independent of the checked code recomputes the verdict from the published document."
+        },
+        "ruleIds": [
+          "AUD-13",
+          "AUD-14",
+          "ORC-05"
+        ]
+      }
+    ]
+  },
+  "tools": [
+    {
+      "id": "photonics-suite",
+      "name": "Photonics Suite",
+      "context": {
+        "en": "My platform — offline desktop software (Windows, Linux); private repository",
+        "fr": "Ma plateforme — logiciel de bureau hors ligne (Windows, Linux) ; dépôt privé"
+      },
+      "description": {
+        "en": [
+          "Offline HTML shell: mini-applications as tabs on a shared runtime (core, io, ui, charts, report); libraries and fonts bundled, no CDN.",
+          "Five families: design (component catalogue, RFQ builder), beam, measurements, photonics, simulators (fibre amplifier, fibre modes, Gaussian beam).",
+          "NW.js Windows executable needing no installation or administrator rights, Linux AppImage; the packaging chain (51-page manual) ships eleven other tools. v0.52; audit: executable refutations, reproducible build, smoke test."
+        ],
+        "fr": [
+          "Coquille HTML hors ligne : mini-applications en onglets sur un socle commun (core, io, ui, charts, report) ; bibliothèques et polices embarquées, sans CDN.",
+          "Cinq familles : conception (base articles, RFQ), faisceau, mesures, photonique, simulateurs (amplificateur fibré, modes de fibre, faisceau gaussien).",
+          "Exécutable Windows NW.js sans installation ni droits administrateur, AppImage Linux ; la chaîne d’empaquetage (manuel de 51 pages) livre onze autres outils. v0.52 ; audit : réfutations exécutables, construction reproductible, test de fumée."
+        ]
+      },
+      "tags": [
+        "HTML/JS",
+        "Python",
+        "NW.js",
+        "AppImage",
+        "offline"
+      ],
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "design-to-test",
+      "name": "design-to-test",
+      "context": {
+        "en": "BKtel Photonics — local application (Python server, browser)",
+        "fr": "BKtel Photonics — application locale (serveur Python, navigateur)"
+      },
+      "description": {
+        "en": [
+          "Local hub (Python, 127.0.0.1 only, no Internet) from design to tests: components, BOMs and their analysis, similar products, product codes, test data, datasheets.",
+          "Fibre Amplifier pre-designs a multi-stage doped-fibre amplifier and exports a draft bill of materials, its pump sizing matching on 410 designs.",
+          "Host header and POST requests checked; tests on synthetic data only.",
+          "v2.180 on 11/11/2026, on Linux since v2.167; Claude writes, Codex reviews, a log per delivery."
+        ],
+        "fr": [
+          "Hub local (Python, 127.0.0.1 seulement, sans Internet) de la conception aux tests : composants, nomenclatures (BOM) et leur analyse, produits similaires, codification, données de test, fiches techniques.",
+          "Fibre Amplifier pré-dimensionne un amplificateur à fibre dopée multi-étage et en exporte une nomenclature de départ, aux pompes concordantes sur 410 conceptions.",
+          "En-tête Host et requêtes POST contrôlés ; tests sur données synthétiques seulement.",
+          "v2.180 au 11/11/2026, sous Linux depuis la v2.167 ; Claude écrit, Codex relit, un journal par livraison."
+        ]
+      },
+      "tags": [
+        "Python",
+        "HTML/JS",
+        "SQLite",
+        "BOM",
+        "fibre-amplifier"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "instruments-interfaces",
+      "name": "Instruments Interfaces",
+      "context": {
+        "en": "BKtel Photonics — test-bench application",
+        "fr": "BKtel Photonics — application de banc de test"
+      },
+      "description": {
+        "en": [
+          "Local web application (Python, 127.0.0.1, no Internet) driving the laser diagnostic bench: laser, power meters, OSA, oscilloscope, generators; 13 drivers (PySerial, PyVISA).",
+          "Measurements through predefined or custom routines, against drive current and laser settings: P(I) with threshold/slope fit (Ith, η, R²), spectrum (FWHM, OSNR, SLSR, ASE share), pulses, burn-in cut only on a statistically confirmed drop.",
+          "Power guard: peak (average / (PRF × pulse width)) compared with the OSA’s or oscilloscope’s limit; above it, the operator confirms the computed minimum attenuation.",
+          "Deployed in offshore production less than six months after the work began; simulated mode without a bench. v4.99."
+        ],
+        "fr": [
+          "Application web locale (Python, 127.0.0.1, sans Internet) pilotant le banc de diagnostic laser : laser, wattmètres, OSA, oscilloscope, générateurs ; 13 pilotes (PySerial, PyVISA).",
+          "Mesures par routines prédéfinies ou personnalisées, selon le courant et les réglages du laser : P(I) avec ajustement seuil/pente (Ith, η, R²), spectre (FWHM, OSNR, SLSR, part d’ASE), impulsions, rodage coupé seulement sur chute statistiquement confirmée.",
+          "Garde de puissance : crête (moyenne / (PRF × largeur d’impulsion)) comparée à la limite de l’OSA ou de l’oscilloscope ; au-delà, l’opérateur confirme l’atténuation minimale calculée.",
+          "Déployée en production délocalisée moins de six mois après le début du projet ; mode simulé sans banc. v4.99."
+        ]
+      },
+      "tags": [
+        "Python",
+        "PyVISA",
+        "PySerial",
+        "instrumentation",
+        "HTML/JS"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "photonics-characterization",
+      "name": "Photonics Characterization",
+      "context": {
+        "en": "BKtel Photonics — Python module and standalone HTML",
+        "fr": "BKtel Photonics — module Python et HTML autonome"
+      },
+      "description": {
+        "en": [
+          "Proposes the acquisitions a product’s test needs and flags gaps, then reads the campaigns without modifying them into a standalone HTML report and explorer.",
+          "Calculations: P(I), gain and efficiencies (slopes, residuals), spectra (OSNR, signal/ASE, pedestal), ASE against current, power and PRF, temporal profiles.",
+          "Each number keeps units, source and parents; a missing value never becomes zero; no automatic conformity verdict.",
+          "Python 0.1.0 (openpyxl only), 39 + 8 Python and JavaScript test files, rendering untested; begun by Codex on the night of 2 to 3 November 2026, measurement preparation reworked by Claude."
+        ],
+        "fr": [
+          "Propose les acquisitions qu’exige le test d’un produit et signale les manques, puis lit les campagnes sans les modifier pour en tirer rapport et explorateur HTML autonomes.",
+          "Calculs : P(I), gain et rendements (pentes, résidus), spectres (OSNR, signal/ASE, piédestal), ASE selon courant, puissance et PRF, profils temporels.",
+          "Chaque nombre garde unités, source et parents ; une donnée manquante ne devient jamais zéro ; aucun verdict de conformité automatique.",
+          "Python 0.1.0 (openpyxl seul), 39 + 8 fichiers de tests Python et JavaScript, rendu navigateur non testé ; lancé par Codex la nuit du 2 au 3 novembre 2026, préparation des mesures reprise par Claude."
+        ]
+      },
+      "tags": [
+        "Python",
+        "openpyxl",
+        "HTML",
+        "provenance",
+        "fibre-lasers"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "carrier-comparison",
+      "name": {
+        "en": "Carrier comparison",
+        "fr": "Comparateur de transporteurs"
+      },
+      "context": {
+        "en": "Logistics — standalone page, reusable shell; private repository",
+        "fr": "Logistique — page autonome, coquille réutilisable ; dépôt privé"
+      },
+      "description": {
+        "en": [
+          "Local page, no server, network or third-party library: compares three express carriers’ zones and rates for a shipment (destination, weight, dimensions; export, import or third country), on a world map.",
+          "Python chain: rate documents (PDF, Excel; PyMuPDF) extracted to CSV, then country table, map, fuel surcharge and rates.",
+          "Company data outside the repository; next step: moving the last remaining facts out of the code."
+        ],
+        "fr": [
+          "Page locale sans serveur, réseau ni bibliothèque tierce : pour un envoi (destination, poids, dimensions ; export, import ou pays tiers), compare zones et tarifs de trois transporteurs express, sur carte du monde.",
+          "Chaîne Python : documents tarifaires (PDF, Excel ; PyMuPDF) extraits en CSV, puis table des pays, carte, surcharge carburant et tarifs.",
+          "Données de l’entreprise hors du dépôt ; prochaine étape : sortir du code les derniers faits qui y restent."
+        ]
+      },
+      "tags": [
+        "HTML/JS",
+        "Python",
+        "PyMuPDF",
+        "logistics"
+      ],
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "observatoire",
+      "name": "Observatoire",
+      "context": {
+        "en": "Personal project — standalone HTML application, CC BY-SA 4.0",
+        "fr": "Projet personnel — application HTML autonome, CC BY-SA 4.0"
+      },
+      "description": {
+        "en": [
+          "One offline HTML file: prices of gold, silver, copper and oil (metals since 1900, US oil since 1859, World Bank since 1960, INSEE since 1990), each series with unit, frequency and definition.",
+          "SMA, EMA, Bollinger, RSI, MACD, volatility, drawdown; SVG and CSV export; three languages (413 keys each); Node.js and Python tests.",
+          "Adapted in 2026, with an AI agent, from a 2025 Python script (written with ChatGPT and Grok) and LaTeX teaching document."
+        ],
+        "fr": [
+          "Un fichier HTML hors ligne : prix de l’or, de l’argent, du cuivre et du pétrole (métaux depuis 1900, pétrole américain depuis 1859, Banque mondiale depuis 1960, INSEE depuis 1990), chaque série avec unité, fréquence et définition.",
+          "SMA, EMA, Bollinger, RSI, MACD, volatilité, drawdown ; export SVG et CSV ; trois langues (413 clés chacune) ; tests Node.js et Python.",
+          "Adapté en 2026, avec un agent, d’un script Python (écrit avec ChatGPT et Grok) et d’un document pédagogique LaTeX de 2025."
+        ]
+      },
+      "tags": [
+        "HTML/JS",
+        "SVG",
+        "Python",
+        "time-series",
+        "CC BY-SA 4.0"
+      ],
+      "url": "https://github.com/luyi-louis/observatoire",
+      "visibility": "public",
+      "agentBuilt": true,
+      "screenshots": [
+        {
+          "src": "/screenshots/observatoire-gold-sma-bollinger.png",
+          "caption": {
+            "en": "Gold: 12- and 24-month moving averages, Bollinger bands, 2020–2026 (original script).",
+            "fr": "Or : moyennes mobiles 12 et 24 mois, bandes de Bollinger, 2020–2026 (script d’origine)."
+          }
+        },
+        {
+          "src": "/screenshots/observatoire-gold-macd.png",
+          "caption": {
+            "en": "Gold: MACD, signal and histogram, 2020–2026 (original script).",
+            "fr": "Or : MACD, signal et histogramme, 2020–2026 (script d’origine)."
+          }
+        },
+        {
+          "src": "/screenshots/observatoire-gold-silver-ratio.png",
+          "caption": {
+            "en": "Log of the gold/silver ratio, monthly, 1990–2025 (original script).",
+            "fr": "Log du rapport or/argent, mensuel, 1990–2025 (script d’origine)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "signal-processing",
+      "name": "signal-processing",
+      "context": {
+        "en": "BKtel Photonics — analysis benches and calculation library",
+        "fr": "BKtel Photonics — bancs d’analyse et bibliothèque de calcul"
+      },
+      "description": {
+        "en": [
+          "Offline page with five benches: RIN, frequency noise (β-separation line, linewidth, fit h2/f² + h1/f + h0), spectrum (OSNR, SLSR, noise figure), stability (Allan deviation), signal segments; v2.2.0.",
+          "JavaScript engine 1.5.0 and a Python twin (standard library only) reproducing its reference cases; applications pin a copy, a tool flags delays.",
+          "Node tests at exact equality against the former pages and the bench application; physics tested on invented curves."
+        ],
+        "fr": [
+          "Page hors ligne à cinq bancs : RIN, bruit de fréquence (ligne β, largeur de raie, ajustement h2/f² + h1/f + h0), spectre (OSNR, SLSR, facteur de bruit), stabilité (écart-type d’Allan), segments de signal ; v2.2.0.",
+          "Moteur JavaScript 1.5.0 et jumeau Python (bibliothèque standard seule) qui redonne ses cas de référence ; les applications en figent une copie, un outil signale les retards.",
+          "Tests Node à l’égalité exacte contre les anciennes pages et l’application de banc ; physique testée sur courbes inventées."
+        ]
+      },
+      "tags": [
+        "JavaScript",
+        "Python",
+        "RIN",
+        "OSNR",
+        "Allan-deviation"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "lppe",
+      "name": "Longitudinal Power Profile Estimator",
+      "context": {
+        "en": "PhD, Télécom Paris — MATLAB, code on Zenodo",
+        "fr": "Thèse, Télécom Paris — MATLAB, code sur Zenodo"
+      },
+      "description": {
+        "en": [
+          "Estimates at the receiver the power profile along a coherent link, from the Kerr (SPM/XPM)–chromatic dispersion interplay.",
+          "Compares transmitter-side dispersion pre-distortion with receiver-side digital correction of the profile to locate power anomalies; talk at OECC 2023.",
+          "Simulated results; code and paper on Zenodo (CC BY 4.0)."
+        ],
+        "fr": [
+          "Estime au récepteur le profil de puissance le long d’une liaison cohérente, via l’interaction Kerr (SPM/XPM)–dispersion chromatique.",
+          "Compare pré-distorsion de dispersion à l’émetteur et correction numérique du profil au récepteur pour localiser des anomalies de puissance ; oral à l’OECC 2023.",
+          "Résultats simulés ; code et article sur Zenodo (CC BY 4.0)."
+        ]
+      },
+      "tags": [
+        "MATLAB",
+        "simulation",
+        "nonlinear-optics",
+        "monitoring"
+      ],
+      "url": "https://zenodo.org/records/17404867",
+      "visibility": "public",
+      "agentBuilt": false,
+      "screenshots": []
+    },
+    {
+      "id": "vae-fir",
+      "name": "VAE-FIR Adaptive Equaliser",
+      "context": {
+        "en": "PhD, Télécom Paris — Python, code on Zenodo",
+        "fr": "Thèse, Télécom Paris — Python, code sur Zenodo"
+      },
+      "description": {
+        "en": [
+          "Adaptive FIR equaliser with a cost function from variational autoencoders (Kullback–Leibler divergence; algorithm by A. Caciularu, extended by V. Lauinger).",
+          "Blind polarisation demultiplexing and carrier recovery (PCS): beats the CMA, even where it fails; phase compensation limited to a few dozen kHz of linewidth and about a hundred kHz of offset.",
+          "With Diane Prato (Python, MATLAB); ECOC 2024 (poster), Journal of Lightwave Technology 2025; simulations; Zenodo (CC BY 4.0), Télécom Paris’s GitLab."
+        ],
+        "fr": [
+          "Égaliseur FIR adaptatif à fonction de coût issue des autoencodeurs variationnels (divergence de Kullback–Leibler ; algorithme d’A. Caciularu, étendu par V. Lauinger).",
+          "Démultiplexage de polarisation et récupération de porteuse en aveugle (PCS) : bat le CMA, même là où il échoue ; compensation de phase limitée à quelques dizaines de kHz de largeur de raie et une centaine de kHz d’écart de fréquence.",
+          "Avec Diane Prato (Python, MATLAB) ; ECOC 2024 (poster), Journal of Lightwave Technology 2025 ; simulations ; Zenodo (CC BY 4.0), GitLab de Télécom Paris."
+        ]
+      },
+      "tags": [
+        "Python",
+        "DSP",
+        "adaptive-filtering",
+        "coherent-optics"
+      ],
+      "url": "https://zenodo.org/records/17370222",
+      "visibility": "public",
+      "agentBuilt": false,
+      "screenshots": []
+    },
+    {
+      "id": "quality-dashboards",
+      "name": {
+        "en": "Quality dashboards (NCP, RMA)",
+        "fr": "Tableaux de bord qualité (NCP, RMA)"
+      },
+      "context": {
+        "en": "BKtel Photonics — desktop application",
+        "fr": "BKtel Photonics — application de bureau"
+      },
+      "description": {
+        "en": [
+          "Non-conformity dashboard built from the Excel follow-up sheets (openpyxl), read without writing and cached; the company database (GET only) is the reference; one tab follows R&D.",
+          "Customer returns (tested locally): folder tree, follow-up sheet and label built in one go; nothing overwritten, renamed or deleted; no network writes without my consent.",
+          "Keyword classifier for customer problems (French, English), developed on synthetic texts only: precision ≥ 0.97 and recall ≥ 0.85 required on 400 texts; not yet wired in.",
+          "Shipped with embedded Python and WebView2."
+        ],
+        "fr": [
+          "Tableau de bord des non-conformités tiré des fiches suiveuses Excel (openpyxl), lues sans écriture et mises en cache ; la base de l’entreprise (GET seulement) fait foi ; un onglet suit la R&D.",
+          "Retour client (testé en local) : arborescence, fiche suiveuse et étiquette créées en une fois ; rien d’écrasé, renommé ni supprimé ; pas d’écriture réseau sans mon accord.",
+          "Classifieur par mots-clés des problèmes clients (français, anglais), mis au point sur textes synthétiques seulement : précision ≥ 0,97 et rappel ≥ 0,85 exigés sur 400 textes ; pas encore branché.",
+          "Livré avec Python embarqué et WebView2."
+        ]
+      },
+      "tags": [
+        "Python",
+        "openpyxl",
+        "quality",
+        "NCP",
+        "RMA"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "ticket-dashboard",
+      "name": {
+        "en": "Ticket dashboard and ticket template",
+        "fr": "Tableau de bord et modèle de tickets"
+      },
+      "context": {
+        "en": "Tooling for my projects — standalone page; private repository",
+        "fr": "Outillage de mes projets — page autonome ; dépôt privé"
+      },
+      "description": {
+        "en": [
+          "Reads the five ticket systems of my projects without writing to them (hashes compared before and after, any difference reported) and builds a standalone HTML page.",
+          "Common export format ticket-export v1 and validator; template 1.4 used by the design hub, the bench application and FBG-DFB.",
+          "168 tests for the reader and the page, 208 for the template, audited by Codex (seven findings integrated)."
+        ],
+        "fr": [
+          "Lit sans y écrire les cinq systèmes de tickets de mes projets (empreintes comparées avant et après, tout écart signalé) et en fait une page HTML autonome.",
+          "Format d’export commun ticket-export v1 et validateur ; gabarit 1.4 repris par le hub de conception, l’application de banc et FBG-DFB.",
+          "168 tests pour le lecteur et la page, 208 pour le gabarit, audité par Codex (sept constats intégrés)."
+        ]
+      },
+      "tags": [
+        "Python",
+        "HTML",
+        "traceability",
+        "tickets"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "process-designer",
+      "name": "Process Designer",
+      "context": {
+        "en": "Production methods — static web application; private repository",
+        "fr": "Méthodes de production — application web statique ; dépôt privé"
+      },
+      "description": {
+        "en": [
+          "Draws live the SVG diagram of a process entered as text (parallel lanes, rework loops); 31 ES modules, no external library or network.",
+          "Arbitrage (failure costs against a control’s savings) and Investigation (from a symptom to the measurements separating its hypotheses) views; costed diagnosis trees.",
+          "JSON, SVG, six tools for an AI assistant (WebMCP). Known limit: the rework calculation could count a branch not taken; fix scoped, not done."
+        ],
+        "fr": [
+          "Dessine en direct le diagramme SVG d’un process saisi en texte (voies parallèles, boucles de reprise) ; 31 modules ES, sans bibliothèque externe ni réseau.",
+          "Vues Arbitrage (coût des échecs contre économie d’un contrôle) et Investigation (du symptôme aux mesures qui départagent ses hypothèses) ; arbres de diagnostic chiffrés.",
+          "JSON, SVG, six outils pour un assistant IA (WebMCP). Limite connue : le calcul de reprise peut compter une branche non parcourue ; correctif cadré, pas fait."
+        ]
+      },
+      "tags": [
+        "JavaScript",
+        "ES modules",
+        "SVG",
+        "process",
+        "WebMCP"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "generic-office-tools",
+      "name": "generic-office-tools",
+      "context": {
+        "en": "Command-line tools — Python; private repository",
+        "fr": "Outils en ligne de commande — Python ; dépôt privé"
+      },
+      "description": {
+        "en": [
+          "Five tools under one contract: JSON envelope, exit codes 0 to 4, no network, no writing outside the output folder, invented fixtures.",
+          "OCR of images and tables (1.2.1, 283 tests of 283): on new fixtures, before the latest corrections, 722 of 722 cells right (ordinary tables), 455 of 618 (difficult); current version and real documents not yet measured.",
+          "Not yet under contract: sorting assembly photos by step (SHA-256 and perceptual hashes, SIFT/ORB with RANSAC, ResNet-18 with k-NN, leave-one-out).",
+          "A Codex study on converting scientific documents: I chose Pandoc with pandoc-crossref over Quarto and a prototype."
+        ],
+        "fr": [
+          "Cinq outils sous un contrat commun : enveloppe JSON, codes de sortie 0 à 4, ni réseau ni écriture hors du dossier de sortie, fixtures inventées.",
+          "OCR d’images et de tableaux (1.2.1, 283 tests sur 283) : sur fixtures neuves, avant les dernières corrections, 722 cellules justes sur 722 (tableaux ordinaires), 455 sur 618 (difficiles) ; version actuelle et documents réels à mesurer.",
+          "Pas encore sous contrat : tri de photos d’assemblage par étape (empreintes SHA-256 et perceptuelles, SIFT/ORB et RANSAC, ResNet-18 et k-NN, leave-one-out).",
+          "Étude de Codex sur la conversion de documents scientifiques : j’ai retenu Pandoc avec pandoc-crossref plutôt que Quarto ou un prototype."
+        ]
+      },
+      "tags": [
+        "Python",
+        "OCR",
+        "OpenCV",
+        "PyTorch",
+        "Pandoc",
+        "JSON"
+      ],
+      "visibility": "internal",
+      "agentBuilt": true,
+      "screenshots": []
+    },
+    {
+      "id": "fibre-simulators",
+      "name": {
+        "en": "Fibre simulators",
+        "fr": "Simulateurs de fibre"
+      },
+      "context": {
+        "en": "Simulation — Python, public repositories",
+        "fr": "Simulation — Python, dépôts publics"
+      },
+      "description": {
+        "en": [
+          "One local window: propagation in passive fibre, amplification in doped fibre, chains of short pulses.",
+          "Python ports of nine open simulators, compared with exact solutions; differences kept as proposals, apart from the faithful port."
+        ],
+        "fr": [
+          "Une fenêtre locale : propagation en fibre passive, amplification en fibre dopée, chaînes d’impulsions courtes.",
+          "Portages Python de neuf simulateurs libres, comparés aux solutions exactes ; écarts proposés à part du portage fidèle."
+        ]
+      },
+      "tags": [
+        "Python",
+        "simulation",
+        "nonlinear-optics"
+      ],
+      "url": "https://github.com/luyi-louis/fibre-simulators",
+      "visibility": "public",
+      "agentBuilt": true,
+      "screenshots": []
+    }
+  ],
+  "toolGraph": {
+    "levels": {
+      "production": {
+        "en": "Applications",
+        "fr": "Applications"
+      },
+      "business": {
+        "en": "Business tools",
+        "fr": "Outils métier"
+      },
+      "engines": {
+        "en": "Engines",
+        "fr": "Moteurs"
+      }
+    },
+    "nodes": [
+      {
+        "id": "dtt",
+        "level": "production",
+        "name": "design-to-test",
+        "role": {
+          "en": "design hub",
+          "fr": "hub de conception"
+        },
+        "project": "design-to-test"
+      },
+      {
+        "id": "ii",
+        "level": "production",
+        "name": "Instruments Interfaces",
+        "role": {
+          "en": "test bench control",
+          "fr": "pilotage du banc"
+        },
+        "project": "instruments-interfaces"
+      },
+      {
+        "id": "dp",
+        "level": "business",
+        "name": "Data Sheet Processing",
+        "role": {
+          "en": "datasheet reading",
+          "fr": "lecture des fiches techniques"
+        }
+      },
+      {
+        "id": "dbq",
+        "level": "business",
+        "name": {
+          "en": "Quality dashboards",
+          "fr": "Tableaux de bord qualité"
+        },
+        "role": {
+          "en": "NCP, RMA",
+          "fr": "NCP, RMA"
+        },
+        "project": "quality-dashboards"
+      },
+      {
+        "id": "dbt",
+        "level": "business",
+        "name": {
+          "en": "Tickets",
+          "fr": "Tickets"
+        },
+        "role": {
+          "en": "dashboard, template",
+          "fr": "tableau de bord, gabarit"
+        },
+        "project": "ticket-dashboard"
+      },
+      {
+        "id": "pd",
+        "level": "business",
+        "name": "Process Designer",
+        "role": {
+          "en": "process diagrams",
+          "fr": "diagrammes de process"
+        },
+        "project": "process-designer"
+      },
+      {
+        "id": "et",
+        "level": "business",
+        "name": "Electronic Toolbox"
+      },
+      {
+        "id": "got",
+        "level": "engines",
+        "name": "generic-office-tools",
+        "role": {
+          "en": "called tools",
+          "fr": "outils appelés"
+        },
+        "project": "generic-office-tools"
+      },
+      {
+        "id": "calc",
+        "level": "engines",
+        "name": "signal-processing",
+        "role": {
+          "en": "calculation library",
+          "fr": "bibliothèque de calcul"
+        },
+        "project": "signal-processing"
+      }
+    ],
+    "links": [
+      {
+        "from": "calc",
+        "to": "dtt",
+        "kind": "code",
+        "label": {
+          "en": "frozen copy",
+          "fr": "copie figée"
+        }
+      },
+      {
+        "from": "calc",
+        "to": "ii",
+        "kind": "code",
+        "label": {
+          "en": "frozen copy",
+          "fr": "copie figée"
+        }
+      },
+      {
+        "from": "got",
+        "to": "dtt",
+        "kind": "code",
+        "label": {
+          "en": "called tool",
+          "fr": "outil appelé"
+        }
+      },
+      {
+        "from": "dtt",
+        "to": "dbq",
+        "kind": "code",
+        "label": {
+          "en": "dependency",
+          "fr": "dépendance"
+        }
+      },
+      {
+        "from": "dbq",
+        "to": "dtt",
+        "kind": "planned",
+        "label": {
+          "en": "planned export",
+          "fr": "export prévu"
+        }
+      },
+      {
+        "from": "dp",
+        "to": "dtt",
+        "kind": "planned",
+        "label": {
+          "en": "merge in progress",
+          "fr": "fusion en cours"
+        }
+      },
+      {
+        "from": "dp",
+        "to": "got",
+        "kind": "planned",
+        "label": {
+          "en": "merge in progress",
+          "fr": "fusion en cours"
+        }
+      },
+      {
+        "from": "dbt",
+        "to": "dtt",
+        "kind": "code",
+        "label": {
+          "en": "ticket template",
+          "fr": "gabarit de tickets"
+        }
+      },
+      {
+        "from": "dbt",
+        "to": "dbq",
+        "kind": "code",
+        "label": {
+          "en": "ticket template",
+          "fr": "gabarit de tickets"
+        }
+      },
+      {
+        "from": "dbt",
+        "to": "ii",
+        "kind": "code",
+        "label": {
+          "en": "ticket template",
+          "fr": "gabarit de tickets"
+        }
+      },
+      {
+        "from": "pd",
+        "to": "ii",
+        "kind": "code",
+        "label": {
+          "en": "drawing code",
+          "fr": "code de dessin"
+        }
+      },
+      {
+        "from": "ii",
+        "to": "dtt",
+        "kind": "exchange",
+        "label": {
+          "en": "measurement files",
+          "fr": "fichiers de mesure"
+        }
+      }
+    ],
+    "packaging": {
+      "label": {
+        "en": "Packaging: one installer per application",
+        "fr": "Empaquetage : un installeur par application"
+      },
+      "project": "photonics-suite"
+    },
+    "devEnv": {
+      "label": {
+        "en": "Development: Agent Monitoring, outside the suite",
+        "fr": "Développement : Agent Monitoring, hors de la suite"
+      }
+    },
+    "text": {
+      "ecosystem": {
+        "en": "Ecosystem",
+        "fr": "Écosystème"
+      },
+      "others": {
+        "en": "Other projects",
+        "fr": "Autres projets"
+      },
+      "hint": {
+        "en": "Choose an application to see its card.",
+        "fr": "Choisissez une application pour afficher sa fiche."
+      },
+      "wip": {
+        "en": "in progress",
+        "fr": "en cours"
+      },
+      "legendCode": {
+        "en": "link in the code",
+        "fr": "lien dans le code"
+      },
+      "legendPlanned": {
+        "en": "planned or in progress",
+        "fr": "prévu ou en cours"
+      },
+      "legendExchange": {
+        "en": "file exchange",
+        "fr": "échange de fichiers"
+      },
+      "legendWip": {
+        "en": "no card yet",
+        "fr": "sans fiche pour l’instant"
+      }
+    }
+  },
+  "openSource": {
+    "groups": [
+      {
+        "id": "learn",
+        "title": {
+          "en": "Learn, play, find one’s way",
+          "fr": "Apprendre, jouer, s’orienter"
+        },
+        "entries": [
+          {
+            "id": "mordicus",
+            "name": "Mordicus",
+            "text": {
+              "en": "Maths, physics, chemistry and engineering formulae up to master’s level: Android app and book, with a mock competitive exam as a game. Built from my preparatory-class notes, extended with AI.",
+              "fr": "Formulaire de maths, physique, chimie et SII jusqu’au master : application Android et livre, avec un concours pour jouer. Tiré de mes notes de prépa, complété avec une IA."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/mordicus"
+              },
+              {
+                "label": "APK + PDF",
+                "href": "https://github.com/luyi-louis/mordicus/releases/latest"
+              }
+            ],
+            "figure": {
+              "src": "/screenshots/mordicus-ecrans.png",
+              "caption": {
+                "en": "Mordicus: a sheet, an exam result, the analysis, the dark theme",
+                "fr": "Mordicus : une fiche, un résultat de concours, l’analyse, le thème sombre"
+              }
+            }
+          },
+          {
+            "id": "art-in-pocket",
+            "name": "Art in Pocket",
+            "text": {
+              "en": "Pictures computed from equations: fractals, attractors, surfaces, tilings, waves. On an Android phone or in a browser, offline.",
+              "fr": "Des images calculées par des équations : fractales, attracteurs, surfaces, pavages, ondes. Sur Android ou dans un navigateur, hors ligne."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/art-in-pocket"
+              }
+            ]
+          },
+          {
+            "id": "conduite-agentique",
+            "name": "Conduite agentique",
+            "text": {
+              "en": "A free book, in French, on working with coding agents: what to entrust to them, what they cost, how to check what they return.",
+              "fr": "Un livre gratuit sur le travail avec des agents de code : ce qu’on leur confie, ce qu’ils coûtent, comment vérifier ce qu’ils rendent."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/conduite-agentique"
+              },
+              {
+                "label": "PDF",
+                "href": "https://github.com/luyi-louis/conduite-agentique/releases/latest"
+              }
+            ]
+          },
+          {
+            "id": "taupin",
+            "name": "Confessions d’un taupin",
+            "text": {
+              "en": "A guide to French preparatory classes for pupils and their parents (in French): tracks, competitive exams, admission rates, daily life.",
+              "fr": "Un guide des classes préparatoires pour les lycéens et leurs parents : filières, concours, taux d’intégration, vie en prépa."
+            },
+            "licence": {
+              "en": "free to read",
+              "fr": "lecture libre"
+            },
+            "links": []
+          },
+          {
+            "id": "lessons",
+            "name": {
+              "en": "Lessons and tutorials",
+              "fr": "Cours et corrigés"
+            },
+            "text": {
+              "en": "Optics tutorial answers with their code; “The golden ratio”, a club session for secondary-school pupils.",
+              "fr": "Corrigés de TD d’optique avec leurs codes ; « Le nombre d’or », séance de club pour collégiens et lycéens."
+            },
+            "licence": "CC BY 4.0",
+            "links": [
+              {
+                "label": {
+                  "en": "Zenodo · optics",
+                  "fr": "Zenodo · optique"
+                },
+                "href": "https://zenodo.org/records/17371080"
+              },
+              {
+                "label": "Zenodo · φ",
+                "href": "https://zenodo.org/records/17370453"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reuse",
+        "title": {
+          "en": "Reuse",
+          "fr": "Réutiliser"
+        },
+        "entries": [
+          {
+            "id": "tikz",
+            "name": {
+              "en": "TikZ drawing bank",
+              "fr": "Banque de dessins TikZ"
+            },
+            "text": {
+              "en": "More than 3,000 LaTeX drawings: optics, physics, electronics, mathematics.",
+              "fr": "Plus de 3 000 dessins LaTeX : optique, physique, électronique, mathématiques."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/tikz-drawing-bank"
+              }
+            ]
+          },
+          {
+            "id": "literature-search",
+            "name": "Literature Search",
+            "text": {
+              "en": "One search field over all your PDFs, and six open services for the papers you lack. Local, no account.",
+              "fr": "Un seul champ de recherche sur tous ses PDF, et six services ouverts pour les articles manquants. Local, sans compte."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/literature-search"
+              }
+            ]
+          },
+          {
+            "id": "bluedot-import",
+            "name": "Bluedot Import",
+            "text": {
+              "en": "Files the transcripts and summaries of a Bluedot account as ordinary Markdown notes, in the folders you choose. Interface in French.",
+              "fr": "Range les transcriptions et résumés d’un compte Bluedot en notes Markdown ordinaires, dans les dossiers de son choix."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/bluedot-import"
+              },
+              {
+                "label": "Linux, Windows",
+                "href": "https://github.com/luyi-louis/bluedot-import/releases/latest"
+              }
+            ]
+          },
+          {
+            "id": "observatoire",
+            "name": "Observatoire",
+            "text": {
+              "en": "Long histories of gold, silver, copper, oil and bitcoin, in one offline page.",
+              "fr": "Longs historiques de l’or, de l’argent, du cuivre, du pétrole et du bitcoin, en une page hors ligne."
+            },
+            "licence": "CC BY-SA 4.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/observatoire"
+              },
+              {
+                "label": "Zenodo",
+                "href": "https://doi.org/10.5281/zenodo.17408896"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "science",
+        "title": {
+          "en": "Open science",
+          "fr": "Science ouverte"
+        },
+        "entries": [
+          {
+            "id": "fibre",
+            "name": {
+              "en": "Light in fibres",
+              "fr": "La lumière dans les fibres"
+            },
+            "text": {
+              "en": "Propagation, amplification and short pulses in one window; Python ports of nine open simulators, compared with exact solutions.",
+              "fr": "Propagation, amplification et impulsions courtes dans une fenêtre ; portages Python de neuf simulateurs libres, comparés aux solutions exactes."
+            },
+            "licence": "Apache 2.0 · GPL-3.0",
+            "links": [
+              {
+                "label": {
+                  "en": "GitHub · simulators",
+                  "fr": "GitHub · simulateurs"
+                },
+                "href": "https://github.com/luyi-louis/fibre-simulators"
+              },
+              {
+                "label": {
+                  "en": "GitHub · ports",
+                  "fr": "GitHub · portages"
+                },
+                "href": "https://github.com/luyi-louis/nonlinear-fibre-simulator"
+              }
+            ]
+          },
+          {
+            "id": "lab-in-pocket",
+            "name": "Lab in Pocket",
+            "text": {
+              "en": "Laboratory calculations on the phone, offline: conversions, Gaussian beams, fibres, pulses, lasers, nonlinear thresholds. Ready to be adapted to another field.",
+              "fr": "Les calculs du labo sur le téléphone, hors ligne : conversions, faisceaux gaussiens, fibres, impulsions, lasers, seuils non linéaires. À décliner pour une autre discipline."
+            },
+            "licence": "Apache 2.0",
+            "links": [
+              {
+                "label": "GitHub",
+                "href": "https://github.com/luyi-louis/lab-in-pocket"
+              },
+              {
+                "label": "APK",
+                "href": "https://github.com/luyi-louis/lab-in-pocket/releases/latest"
+              }
+            ]
+          },
+          {
+            "id": "thesis",
+            "name": {
+              "en": "PhD: code and figures",
+              "fr": "Thèse : codes et figures"
+            },
+            "text": {
+              "en": "Power-profile estimator, VAE-FIR equaliser (two versions) and TikZ sources of the figures, with the papers.",
+              "fr": "Estimateur de profil de puissance, égaliseur VAE-FIR (deux versions) et sources TikZ des figures, avec les articles."
+            },
+            "licence": "CC BY 4.0",
+            "links": [
+              {
+                "label": "Zenodo · OECC",
+                "href": "https://zenodo.org/records/17404867"
+              },
+              {
+                "label": "Zenodo · ECOC",
+                "href": "https://zenodo.org/records/17370079"
+              },
+              {
+                "label": "Zenodo · JLT",
+                "href": "https://zenodo.org/records/17370222"
+              },
+              {
+                "label": "Zenodo · TikZ",
+                "href": "https://zenodo.org/records/17404981"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "thesisTitle": {
+      "fr": "Solutions de surveillance avancée des réseaux optiques",
+      "en": "Enhanced monitoring solutions for optical fiber networks"
+    },
+    "institution": "Télécom Paris, Institut Polytechnique de Paris",
+    "period": "04/2022 – 09/2025",
+    "manuscriptUrl": "https://theses.hal.science/tel-05444709",
+    "summary": {
+      "fr": "Surveillance de paramètres physiques des liaisons optiques cohérentes du réseau cœur, par traitement numérique du signal en réception, selon deux axes. Malgré une tentative sérieuse de banc expérimental, tous les résultats viennent de simulations.",
+      "en": "Monitoring of physical parameters in coherent optical links of the core network, through receiver-side digital signal processing, along two axes. Despite a serious attempt at an experimental set-up, all results come from simulations."
+    },
+    "axes": [
+      {
+        "id": "power-profile",
+        "title": {
+          "fr": "Profil de puissance le long de la fibre",
+          "en": "Power profile along the fibre"
+        },
+        "body": {
+          "fr": "Estimation du profil longitudinal de puissance (LPPE) : la non-commutativité de l’effet Kerr et de la dispersion chromatique permet de localiser et chiffrer une perte depuis le seul signal reçu. J’ai remplacé la pré-distorsion de dispersion à l’émission par une correction au récepteur, à précision comparable en simulation, et formalisé les interactions dispersion–Kerr.",
+          "en": "Longitudinal power profile estimation (LPPE): the non-commutativity of the Kerr effect and chromatic dispersion makes it possible to locate and quantify a loss from the received signal alone. I replaced transmitter-side dispersion pre-distortion with a receiver-side correction, with comparable accuracy in simulation, and formalised dispersion–Kerr interactions."
+        },
+        "publicationIds": [
+          "pub-oecc-2023"
+        ]
+      },
+      {
+        "id": "vae-fir",
+        "title": {
+          "fr": "Polarisation et phase : l’égaliseur VAE-FIR",
+          "en": "Polarisation and phase: the VAE-FIR equaliser"
+        },
+        "body": {
+          "fr": "Avec la mise en forme probabiliste (PCS), l’algorithme à module constant (CMA) ne suit plus la polarisation. J’ai étendu à la phase un égaliseur existant, FIR à fonction de coût d’autoencodeur variationnel (VAE-FIR) : en simulation, il dépasse nettement le CMA en polarisation ; pour la phase, il ne corrige que des écarts résiduels.",
+          "en": "With probabilistic shaping (PCS), the constant modulus algorithm (CMA) no longer tracks polarisation. I extended to phase an existing FIR equaliser with a variational-autoencoder cost function (VAE-FIR): in simulation, it clearly outperforms the CMA for polarisation; for phase, it corrects only residual deviations."
+        },
+        "publicationIds": [
+          "pub-ecoc-2024",
+          "pub-jlt-2025"
+        ]
+      },
+      {
+        "id": "open-releases",
+        "title": {
+          "fr": "Code et figures en accès ouvert",
+          "en": "Open code and figures"
+        },
+        "body": {
+          "fr": "Sur Zenodo (CC BY 4.0) : article OECC 2023 et code de l’estimateur (17404867) ; code VAE-FIR documenté, version 1 avec ECOC 2024 (17370079), version 2 avec JLT 2025 (17370222) ; sources TikZ de la plupart des figures (17404981).",
+          "en": "On Zenodo (CC BY 4.0): the OECC 2023 paper and the estimator code (17404867); the documented VAE-FIR code, version 1 with ECOC 2024 (17370079), version 2 with JLT 2025 (17370222); TikZ sources for most figures (17404981)."
+        },
+        "publicationIds": [
+          "pub-oecc-2023",
+          "pub-ecoc-2024",
+          "pub-jlt-2025"
+        ]
+      }
+    ],
+    "context": {
+      "fr": [
+        "Conférences : OECC 2023 (Shanghai), ECOC 2024 (Francfort).",
+        "Comité junior de la 5e conférence JWOC (Télécom Paris, 10/2023).",
+        "Relecteur : Journal of Lightwave Technology (2025), Optical Fiber Technology (Elsevier, 2023)."
+      ],
+      "en": [
+        "Conferences: OECC 2023 (Shanghai), ECOC 2024 (Frankfurt).",
+        "Junior committee of the 5th JWOC conference (Télécom Paris, 10/2023).",
+        "Reviewer: Journal of Lightwave Technology (2025), Optical Fiber Technology (Elsevier, 2023)."
+      ]
+    }
+  },
+  "publications": [
+    {
+      "id": "pub-oecc-2023",
+      "title": "Relaxing dispersion pre-distorsion constraints of receiver-based power profile estimators",
+      "authors": "L. Tomczyk, É. Awwad, P. Ramantanis, C. Ware",
+      "journal": "OECC 2023 — Opto-Electronics and Communications Conference",
+      "date": "2023",
+      "doi": "10.1109/OECC56963.2023.10209744",
+      "url": "https://doi.org/10.1109/OECC56963.2023.10209744",
+      "plain": {
+        "fr": "Montre en simulation qu’on peut situer et chiffrer une perte sur la fibre depuis le récepteur, sans préparer le signal à l’émission, à précision comparable.",
+        "en": "Shows in simulation that a fibre loss can be located and quantified from the receiver, without transmitter-side pre-conditioning, with comparable accuracy."
+      }
+    },
+    {
+      "id": "pub-ecoc-2024",
+      "title": "Blind State of Polarisation Monitoring Using Variational AutoEncoders-inspired Adaptive Filter",
+      "authors": "L. Tomczyk, É. Awwad, D. Prato, C. Ware",
+      "journal": "ECOC 2024 — European Conference on Optical Communication, Frankfurt",
+      "date": "2024",
+      "url": "https://zenodo.org/records/17370079",
+      "plain": {
+        "fr": "Montre en simulation que la mise en forme probabiliste (débit réglé par un seul paramètre) met en défaut le suivi classique de la polarisation, et évalue une alternative inspirée de l’apprentissage automatique.",
+        "en": "Shows in simulation that probabilistic shaping (bit rate set by a single parameter) defeats conventional polarisation tracking, and assesses an alternative inspired by machine learning."
+      }
+    },
+    {
+      "id": "pub-jlt-2025",
+      "title": "Blind Polarisation Demultiplexing and Carrier Recovery Using FIR-based Variational AutoEncoder Equaliser for Probabilistic Constellation Shaping in Optical Fibre Communications",
+      "authors": "L. Tomczyk, É. Awwad, C. Ware",
+      "journal": "Journal of Lightwave Technology (IEEE)",
+      "date": "2025",
+      "doi": "10.1109/JLT.2025.3603685",
+      "url": "https://doi.org/10.1109/JLT.2025.3603685",
+      "plain": {
+        "fr": "Étend à la phase l’égaliseur d’ECOC 2024 : en simulation, il sépare nettement mieux les deux polarisations que la méthode classique, mais ne corrige que de faibles écarts résiduels de phase et de fréquence.",
+        "en": "Extends the ECOC 2024 equaliser to phase: in simulation, it separates the two polarisations clearly better than the conventional method, but corrects only small residual phase and frequency deviations."
+      }
+    }
+  ],
+  "ethics": {
+    "title": {
+      "fr": "Éthique de la recherche",
+      "en": "Research ethics"
+    },
+    "lines": {
+      "fr": [
+        "Ma thèse se clôt sur l’éthique de la recherche : des réseaux plus robustes, pour quels usages ?",
+        "Les rendre plus robustes nourrit une consommation de données qui ne cesse de croître.",
+        "Le chercheur ne peut se dédouaner en séparant la science de ses usages.",
+        "La recherche répond-elle à une demande, ou la crée-t-elle ?",
+        "Après Grothendieck (CERN, 1972), j’y appelle à déserter la recherche scientifique."
+      ],
+      "en": [
+        "My thesis closes on research ethics: more robust networks, but put to what use?",
+        "Making them more robust feeds a consumption of data that keeps on growing.",
+        "Researchers cannot absolve themselves by separating science from its uses.",
+        "Does research meet a demand, or create it?",
+        "After Grothendieck (CERN, 1972), I call in it for deserting scientific research."
+      ]
+    },
+    "sourceUrl": "https://theses.hal.science/tel-05444709v1"
+  },
+  "teaching": [
+    {
+      "id": "elec101",
+      "title": {
+        "fr": "Électronique des systèmes d’acquisition (ELEC101)",
+        "en": "Electronics of Acquisition Systems (ELEC101)"
+      },
+      "context": {
+        "fr": "Télécom Paris, 1re année · TP · 2023-2024",
+        "en": "Télécom Paris, first year · labs · 2023–24"
+      },
+      "description": {
+        "fr": [
+          "Filtrage analogique et conversion analogique-numérique.",
+          "Fiche de 4 pages sur la conversion (11 février 2024, CC BY-NC-SA) : densité spectrale du bruit, étalement du bruit par suréchantillonnage, taux de rejet."
+        ],
+        "en": [
+          "Analogue filtering and analogue-to-digital conversion.",
+          "A 4-page handout on conversion (11 February 2024, CC BY-NC-SA): noise spectral density, noise spreading through oversampling, rejection ratio."
+        ]
+      }
+    },
+    {
+      "id": "com101",
+      "title": {
+        "fr": "Optique et photonique (COM101)",
+        "en": "Optics and Photonics (COM101)"
+      },
+      "context": {
+        "fr": "Télécom Paris, 1re année · TD et TP · 2022-2023 à 2024-2025",
+        "en": "Télécom Paris, first year · tutorials and labs · 2022–23 to 2024–25"
+      },
+      "description": {
+        "fr": [
+          "Cours d’un autre enseignant, dont j’encadrais les séances : ondes et transformée de Fourier, diffraction, traitement optique de l’information, fibres, lasers.",
+          "Corrigés des TD (40 pages, 16 octobre 2025), dont la résolution des appareils photo numériques et la fibre à gradient d’indice ; publiés sur Zenodo (CC BY 4.0) avec les codes de diffraction.",
+          "Codes MATLAB : diffraction de Fraunhofer par FFT 2D de l’image d’une ouverture (2022, revu en 2024), interférence de deux impulsions décalées pour montrer la cohérence."
+        ],
+        "en": [
+          "Sessions of a course run by another lecturer: waves and Fourier transform, diffraction, optical information processing, fibres, lasers.",
+          "Tutorial answers (40 pages, 16 October 2025), including digital-camera resolution and graded-index fibres; on Zenodo (CC BY 4.0) with the diffraction code.",
+          "MATLAB code: Fraunhofer diffraction by 2D FFT of an aperture image (2022, revised in 2024); interference of two delayed pulses to show coherence."
+        ]
+      },
+      "url": "https://zenodo.org/records/17371080"
+    },
+    {
+      "id": "mq-sc",
+      "title": {
+        "fr": "Introduction aux technologies quantiques : physique des semi-conducteurs",
+        "en": "Introduction to Quantum Technologies: Semiconductor Physics"
+      },
+      "context": {
+        "fr": "Télécom Paris, 1re année · TD · printemps 2025",
+        "en": "Télécom Paris, first year · tutorials · spring 2025"
+      },
+      "description": {
+        "fr": [
+          "Semi-conducteurs, jonction PN, composants électroniques.",
+          "Après les séances, 4 pages (avril 2025) répondent aux questions promises et corrigent une erreur de ma part relevée par des étudiants : la distribution de Fermi sans le niveau de Fermi."
+        ],
+        "en": [
+          "Semiconductors, the PN junction, electronic components.",
+          "Afterwards, 4 pages (April 2025) answer the promised questions and correct an error of mine spotted by students: the Fermi distribution without the Fermi level."
+        ]
+      }
+    },
+    {
+      "id": "tse101",
+      "title": {
+        "fr": "Sciences du changement climatique (TSE101)",
+        "en": "Climate Change Science (TSE101)"
+      },
+      "context": {
+        "fr": "Télécom Paris, 1re année · TD · 2023 et 2024",
+        "en": "Télécom Paris, first year · tutorials · 2023 and 2024"
+      },
+      "description": {
+        "fr": [
+          "L’équation de Kaya (émissions, énergie, PIB, population) ; sujets de l’équipe du cours."
+        ],
+        "en": [
+          "The Kaya identity (emissions, energy, GDP, population); exercises by the course team."
+        ]
+      }
+    },
+    {
+      "id": "sublimaths",
+      "title": {
+        "fr": "Sublimaths : du nombre d’or au pavage de Penrose",
+        "en": "Sublimaths: from the Golden Ratio to Penrose Tiling"
+      },
+      "context": {
+        "fr": "Club de mathématiques des étudiants de Télécom Paris, pour collégiens et lycéens · 2 décembre 2023",
+        "en": "Télécom Paris students’ maths club for secondary-school pupils · 2 December 2023"
+      },
+      "description": {
+        "fr": [
+          "Ateliers du samedi après-midi, dès la 5e.",
+          "Ma séance : suite de Fibonacci, nombre d’or en géométrie, en architecture et dans la nature, spirale d’or, puis pavages de Penrose, construits par les enfants eux-mêmes.",
+          "Support de 23 pages (octobre 2023) publié sur Zenodo, sans les codes MATLAB et Python de la séance."
+        ],
+        "en": [
+          "Saturday-afternoon workshops, from the French 5e (lower secondary) up.",
+          "My session: Fibonacci sequence, golden ratio in geometry, architecture and nature, golden spiral, then Penrose tilings, built by the children themselves.",
+          "The 23-page handout (October 2023) is on Zenodo, without the session’s MATLAB and Python code."
+        ]
+      },
+      "url": "https://zenodo.org/records/17370453"
+    },
+    {
+      "id": "tutoring",
+      "title": {
+        "fr": "Cours particuliers",
+        "en": "Private tutoring"
+      },
+      "context": {
+        "fr": "Acadomia, puis Anacours · depuis 09/2023",
+        "en": "Acadomia, then Anacours · since 09/2023"
+      },
+      "description": {
+        "fr": [
+          "En licence (1re et 2e années) : électromagnétisme, thermodynamique, mécanique, diffusion, analyse réelle.",
+          "Au lycée, supports écrits en 2026 : synthèse de 10 pages, avec exercices, sur les réactions acido-basiques et d’oxydoréduction ; fiche sur les droites et plans ; cours de mécanique du point, en cours de rédaction, autour de la chute libre.",
+          "Annales du baccalauréat 2021-2025 et corrigés, rassemblés pour l’entraînement."
+        ],
+        "en": [
+          "First- and second-year undergraduates: electromagnetism, thermodynamics, mechanics, diffusion, real analysis.",
+          "Secondary school, 2026 material: a 10-page summary of acid–base and redox reactions with exercises; a sheet on lines and planes; a particle-mechanics course in progress, built around free fall.",
+          "Baccalauréat papers 2021–2025 and worked solutions, gathered for practice."
+        ]
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "manager-key-engineer",
+      "original": "en",
+      "spoken": true,
+      "text": {
+        "en": "Louis is our key engineer, he is our hope.",
+        "fr": "Louis est notre ingénieur clé, il est notre espoir."
+      },
+      "role": {
+        "fr": "Mon patron, en public devant les responsables financiers de notre maison mère",
+        "en": "The head of my company, in public before our parent group’s finance executives"
+      },
+      "year": "2026"
+    },
+    {
+      "id": "enssat-experimenter",
+      "original": "en",
+      "text": {
+        "en": "Mr. Tomczyk has great qualities as an experimenter and systematically seeks to formalize his observations by using suitable theoretical models.",
+        "fr": "M. Tomczyk a de grandes qualités d’expérimentateur et cherche systématiquement à formaliser ses observations à l’aide de modèles théoriques adaptés."
+      },
+      "role": {
+        "fr": "Enseignant-chercheur, ENSSAT",
+        "en": "Lecturer, ENSSAT"
+      },
+      "year": "2021"
+    },
+    {
+      "id": "phd-talent",
+      "original": "en",
+      "text": {
+        "en": "…he proved to be as talented and competent as he was determined and hard-working, quickly mastering new tools and skills as needed.",
+        "fr": "…il s’est montré aussi talentueux et compétent que déterminé et travailleur, maîtrisant rapidement les outils et compétences nouvelles selon les besoins."
+      },
+      "role": {
+        "fr": "Mes directeurs de thèse, Télécom Paris",
+        "en": "My PhD supervisors, Télécom Paris"
+      },
+      "year": "2024"
+    },
+    {
+      "id": "phd-lead",
+      "original": "en",
+      "text": {
+        "en": "…quickly taking the lead and organizing his fellow members, and generally maintaining his always-reliable attitude of volunteering and taking charge as needed.",
+        "fr": "…prenant rapidement la tête et organisant ses collègues, avec cette attitude toujours fiable qui le pousse à se porter volontaire et à prendre les choses en main quand il le faut."
+      },
+      "role": {
+        "fr": "Mes directeurs de thèse, Télécom Paris",
+        "en": "My PhD supervisors, Télécom Paris"
+      },
+      "year": "2024"
+    },
+    {
+      "id": "teaching-best",
+      "original": "en",
+      "text": {
+        "en": "He is undoubtedly the best teacher among the doctoral students I have met since the start of my career.",
+        "fr": "C’est sans aucun doute le meilleur enseignant parmi les doctorants que j’ai rencontrés depuis le début de ma carrière."
+      },
+      "role": {
+        "fr": "Responsable d’un cours où j’ai enseigné, Télécom Paris",
+        "en": "Lecturer in charge of a course I taught, Télécom Paris"
+      },
+      "year": "2024"
+    },
+    {
+      "id": "phd-advocacy",
+      "original": "en",
+      "text": {
+        "en": "Louis has shown a keen interest in advocating for the students’ community, often demonstrating a proactive and collective spirit in his efforts.",
+        "fr": "Louis s’est montré très attaché à défendre la communauté étudiante, faisant souvent preuve d’un esprit proactif et collectif."
+      },
+      "role": {
+        "fr": "Mes directeurs de thèse, Télécom Paris",
+        "en": "My PhD supervisors, Télécom Paris"
+      },
+      "year": "2024"
+    },
+    {
+      "id": "teaching-preparation",
+      "original": "en",
+      "text": {
+        "en": "…he came to attend my classes on the same subjects beforehand to find out precisely what I was teaching. He is the only doctoral student in 20 years who has made this effort spontaneously.",
+        "fr": "…il venait assister en amont à mes cours sur les mêmes sujets, pour savoir précisément ce que j’enseignais. C’est le seul doctorant en vingt ans à avoir fait cet effort spontanément."
+      },
+      "role": {
+        "fr": "Responsable d’un cours où j’ai enseigné, Télécom Paris",
+        "en": "Lecturer in charge of a course I taught, Télécom Paris"
+      },
+      "year": "2024"
+    },
+    {
+      "id": "phd-perfection",
+      "original": "en",
+      "text": {
+        "en": "He is deeply invested in his ideas and strives for perfection, which occasionally leads to robust exchanges.",
+        "fr": "Il est profondément investi dans ses idées et vise la perfection, ce qui donne parfois lieu à des échanges vifs."
+      },
+      "role": {
+        "fr": "Mes directeurs de thèse, Télécom Paris",
+        "en": "My PhD supervisors, Télécom Paris"
+      },
+      "year": "2024"
+    }
+  ],
+  "languageLabels": {
+    "en": "EN",
+    "fr": "FR"
+  },
+  "languageNames": {
+    "en": "English",
+    "fr": "Français"
+  },
+  "noscriptText": {
+    "message": {
+      "en": "This site needs JavaScript to display.",
+      "fr": "Ce site a besoin de JavaScript pour s’afficher."
+    },
+    "pdf": {
+      "en": "The CV is available as a PDF:",
+      "fr": "Le CV est disponible en PDF :"
+    }
+  },
+  "barText": {
+    "sections": {
+      "en": "Sections",
+      "fr": "Sections"
+    },
+    "fold": {
+      "en": "Fold the sidebar",
+      "fr": "Replier la barre latérale"
+    }
+  },
+  "commonText": {
+    "public": {
+      "en": "Public",
+      "fr": "Public"
+    },
+    "internal": {
+      "en": "Internal tool",
+      "fr": "Outil interne"
+    },
+    "agentBuilt": {
+      "en": "Built by directing AI agents",
+      "fr": "Construit en dirigeant des agents IA"
+    },
+    "open": {
+      "en": "Open",
+      "fr": "Ouvrir"
+    },
+    "view": {
+      "en": "View",
+      "fr": "Voir"
+    },
+    "rules": {
+      "en": "Manual rules:",
+      "fr": "Règles du manuel :"
+    },
+    "systems": {
+      "en": "What I built",
+      "fr": "Ce que j’ai construit"
+    },
+    "principles": {
+      "en": "Working rules",
+      "fr": "Règles de travail"
+    },
+    "readThesis": {
+      "en": "Read the thesis",
+      "fr": "Lire la thèse"
+    },
+    "context": {
+      "en": "Context",
+      "fr": "Contexte"
+    },
+    "axes": {
+      "en": "Research axes",
+      "fr": "Axes de recherche"
+    },
+    "screenshotsSoon": {
+      "en": "No screenshot: internal tool",
+      "fr": "Pas de capture : outil interne"
+    },
+    "translatedFromEnglish": {
+      "en": "",
+      "fr": "traduit de l’anglais"
+    },
+    "fromLetters": {
+      "en": "From recommendation letters, and one sentence said in public; authors unnamed; letters on request.",
+      "fr": "Extraits de lettres de recommandation et une phrase dite en public, sans le nom de leurs auteurs ; lettres sur demande."
+    },
+    "showAll": {
+      "en": "Show all",
+      "fr": "Tout afficher"
+    },
+    "close": {
+      "en": "Close",
+      "fr": "Fermer"
+    },
+    "present": {
+      "en": "Present",
+      "fr": "aujourd’hui"
+    },
+    "language": {
+      "en": "Language",
+      "fr": "Langue"
+    },
+    "theme": {
+      "en": "Theme",
+      "fr": "Thème"
+    },
+    "themeDark": {
+      "en": "Dark",
+      "fr": "Sombre"
+    },
+    "themeLight": {
+      "en": "Light",
+      "fr": "Clair"
+    },
+    "enlarge": {
+      "en": "Enlarge",
+      "fr": "Agrandir"
+    },
+    "showLess": {
+      "en": "Show fewer",
+      "fr": "En afficher moins"
+    },
+    "builtWith": {
+      "en": "Site built by directing AI agents (Claude Code).",
+      "fr": "Site construit en dirigeant des agents IA (Claude Code)."
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "fr": "Tous droits réservés."
+    }
+  },
+  "sectionTitles": {
+    "highlights": {
+      "en": "At a glance",
+      "fr": "En bref"
+    },
+    "photonics": {
+      "en": "Optics & photonics",
+      "fr": "Optique & photonique"
+    },
+    "product": {
+      "en": "Product & production (PLM)",
+      "fr": "Produit & production (PLM)"
+    },
+    "agentic": {
+      "en": "Directing AI agents",
+      "fr": "Conduite d’agents IA"
+    },
+    "tools": {
+      "en": "Software & tools",
+      "fr": "Logiciels & outils"
+    },
+    "open": {
+      "en": "Open source & knowledge sharing",
+      "fr": "Open source & transmission"
+    },
+    "research": {
+      "en": "Research",
+      "fr": "Recherche"
+    },
+    "ethics": {
+      "en": "Research ethics",
+      "fr": "Éthique de la recherche"
+    },
+    "experience": {
+      "en": "Work experience",
+      "fr": "Expérience professionnelle"
+    },
+    "publications": {
+      "en": "Publications",
+      "fr": "Publications"
+    },
+    "teaching": {
+      "en": "Teaching",
+      "fr": "Enseignement"
+    },
+    "education": {
+      "en": "Education",
+      "fr": "Formation"
+    },
+    "skills": {
+      "en": "Skills",
+      "fr": "Compétences"
+    },
+    "engagements": {
+      "en": "Commitments & responsibilities",
+      "fr": "Engagements & responsabilités"
+    },
+    "testimonials": {
+      "en": "What they say",
+      "fr": "Ce qu’ils en disent"
+    }
+  }
+}

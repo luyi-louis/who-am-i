@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --paper: #121614;
+  --surface: #1a1f1d;
+  --surface-2: #151a18;
+  --surface-3: #202724;
+  --hover: #222927;
+  --ink: #e2e7e1;
+  --ink-soft: #c4cdc7;
+  --muted: #9ba7a0;
+  --line: #2e3733;
+  --line-strong: #3a4741;
+  --accent: #8cc7ad;
+  --accent-hover: #a8d8c2;
+  --accent-pale: #22332c;
+  --on-accent: #10201a;
+  --gold: #d4b07b;
+  --gold-pale: #2d2719;
+  --gold-line: #8f7548;
+  --focus: #d4b07b;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f4f0e5;
+  --surface: #fcf7ec;
+  --surface-2: #efece2;
+  --surface-3: #e8ebdf;
+  --hover: #e5e8dd;
+  --ink: #273b36;
+  --ink-soft: #3d4f49;
+  --muted: #58665f;
+  --line: #dcdfd3;
+  --line-strong: #c9d2c5;
+  --accent: #285b4c;
+  --accent-hover: #194735;
+  --accent-pale: #e5ece1;
+  --on-accent: #fcf7ec;
+  --gold: #7f5c2d;
+  --gold-pale: #f1e5cc;
+  --gold-line: #b69663;
+  --focus: #7f5c2d;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-hover: var(--hover);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-pale: var(--accent-pale);
+  --color-on-accent: var(--on-accent);
+  --color-gold: var(--gold);
+  --color-gold-pale: var(--gold-pale);
+  --color-gold-line: var(--gold-line);
+  --color-focus: var(--focus);
+  /* Character by character, the first font that has it: CMU Bright, then its complement (ℓ, ≥, ↔, ≈, narrow space). */
+  --font-sans: var(--font-cmu-bright), var(--font-cmbright-complement), Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-cmu-bright), var(--font-cmbright-complement), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
