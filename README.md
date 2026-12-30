@@ -7,7 +7,10 @@ Photonics engineer, PhD: fibre lasers, optical communications, software for the 
 - **CV — Industry**: [English](public/cv/tomczyk_cv_business_en.pdf), [français](public/cv/tomczyk_cv_business_fr.pdf)
 - **CV — Academic**: [English](public/cv/tomczyk_cv_academic_en.pdf), [français](public/cv/tomczyk_cv_academic_fr.pdf)
 
-## Applications, open source
+## Open science, open source
+
+I publish applications, guides and ready-to-use tools, as open as possible: Apache 2.0, unless a repository says otherwise.
+Written by directing AI coding agents.
 
 - [Mordicus](https://github.com/luyi-louis/mordicus): Maths, physics, chemistry and engineering formulae up to master’s level: Android app and book, with a mock competitive exam as a game. Built from my preparatory-class notes, extended with AI.
 - [Art in Pocket](https://github.com/luyi-louis/art-in-pocket): Pictures computed from equations: fractals, attractors, surfaces, tilings, waves. On an Android phone or in a browser, offline.
@@ -37,5 +40,5 @@ One page, in English and in French, that holds all of this and more. Next.js, Re
 
 This repository is generated from the site's working copy: a change made here by hand would be overwritten.
 
-Text, images and code: © ℓouis tomczyk, all rights reserved. Logos belong to their owners.
+Code: Apache 2.0, see `LICENSE`. CVs, texts and images: © ℓouis tomczyk. Logos belong to their owners.
 Fonts: licences beside them, in `src/app/fonts/`.
