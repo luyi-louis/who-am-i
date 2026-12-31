@@ -1501,8 +1501,8 @@
       "id": "tracassin",
       "name": "Tracassin",
       "context": {
-        "en": "Personal project — standalone HTML application, CC BY-SA 4.0",
-        "fr": "Projet personnel — application HTML autonome, CC BY-SA 4.0"
+        "en": "Personal project — standalone HTML application, Apache 2.0",
+        "fr": "Projet personnel — application HTML autonome, Apache 2.0"
       },
       "description": {
         "en": [
@@ -1521,7 +1521,7 @@
         "SVG",
         "Python",
         "time-series",
-        "CC BY-SA 4.0"
+        "Apache 2.0"
       ],
       "url": "https://github.com/luyi-louis/tracassin",
       "visibility": "public",
@@ -2241,7 +2241,7 @@
               "en": "Long histories of gold, silver, copper, oil and bitcoin, in one offline page.",
               "fr": "Longs historiques de l’or, de l’argent, du cuivre, du pétrole et du bitcoin, en une page hors ligne."
             },
-            "licence": "CC BY-SA 4.0",
+            "licence": "Apache 2.0",
             "links": [
               {
                 "label": "GitHub",
