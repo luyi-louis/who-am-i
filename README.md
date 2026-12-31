@@ -18,7 +18,7 @@ Written by directing AI coding agents.
 - [TikZ drawing bank](https://github.com/luyi-louis/tikz-drawing-bank): More than 3,000 LaTeX drawings: optics, physics, electronics, mathematics.
 - [Literature Search](https://github.com/luyi-louis/literature-search): One search field over all your PDFs, and six open services for the papers you lack. Local, no account.
 - [Bluedot Import](https://github.com/luyi-louis/bluedot-import): Files the transcripts and summaries of a Bluedot account as ordinary Markdown notes, in the folders you choose. Interface in French.
-- [Observatoire](https://github.com/luyi-louis/observatoire): Long histories of gold, silver, copper, oil and bitcoin, in one offline page.
+- [Tracassin](https://github.com/luyi-louis/tracassin): Long histories of gold, silver, copper, oil and bitcoin, in one offline page.
 - [Light in fibres](https://github.com/luyi-louis/fibre-simulators): Propagation, amplification and short pulses in one window; Python ports of nine open simulators, compared with exact solutions.
 - [Lab in Pocket](https://github.com/luyi-louis/lab-in-pocket): Laboratory calculations on the phone, offline: conversions, Gaussian beams, fibres, pulses, lasers, nonlinear thresholds. Ready to be adapted to another field.
 

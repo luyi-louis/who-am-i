@@ -1498,8 +1498,8 @@
       "screenshots": []
     },
     {
-      "id": "observatoire",
-      "name": "Observatoire",
+      "id": "tracassin",
+      "name": "Tracassin",
       "context": {
         "en": "Personal project — standalone HTML application, CC BY-SA 4.0",
         "fr": "Projet personnel — application HTML autonome, CC BY-SA 4.0"
@@ -1523,26 +1523,26 @@
         "time-series",
         "CC BY-SA 4.0"
       ],
-      "url": "https://github.com/luyi-louis/observatoire",
+      "url": "https://github.com/luyi-louis/tracassin",
       "visibility": "public",
       "agentBuilt": true,
       "screenshots": [
         {
-          "src": "/screenshots/observatoire-gold-sma-bollinger.png",
+          "src": "/screenshots/tracassin-gold-sma-bollinger.png",
           "caption": {
             "en": "Gold: 12- and 24-month moving averages, Bollinger bands, 2020–2026 (original script).",
             "fr": "Or : moyennes mobiles 12 et 24 mois, bandes de Bollinger, 2020–2026 (script d’origine)."
           }
         },
         {
-          "src": "/screenshots/observatoire-gold-macd.png",
+          "src": "/screenshots/tracassin-gold-macd.png",
           "caption": {
             "en": "Gold: MACD, signal and histogram, 2020–2026 (original script).",
             "fr": "Or : MACD, signal et histogramme, 2020–2026 (script d’origine)."
           }
         },
         {
-          "src": "/screenshots/observatoire-gold-silver-ratio.png",
+          "src": "/screenshots/tracassin-gold-silver-ratio.png",
           "caption": {
             "en": "Log of the gold/silver ratio, monthly, 1990–2025 (original script).",
             "fr": "Log du rapport or/argent, mensuel, 1990–2025 (script d’origine)."
@@ -2235,8 +2235,8 @@
             ]
           },
           {
-            "id": "observatoire",
-            "name": "Observatoire",
+            "id": "tracassin",
+            "name": "Tracassin",
             "text": {
               "en": "Long histories of gold, silver, copper, oil and bitcoin, in one offline page.",
               "fr": "Longs historiques de l’or, de l’argent, du cuivre, du pétrole et du bitcoin, en une page hors ligne."
@@ -2245,7 +2245,7 @@
             "links": [
               {
                 "label": "GitHub",
-                "href": "https://github.com/luyi-louis/observatoire"
+                "href": "https://github.com/luyi-louis/tracassin"
               },
               {
                 "label": "Zenodo",
